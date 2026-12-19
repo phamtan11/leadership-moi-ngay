@@ -9,6 +9,7 @@
   const ID_RE = /^[a-z0-9-]{1,80}$/;
   const MAX_ANSWER = 20000;
   const MAX_WISH = 500;
+  const NEW_DAYS = 30; // bài thêm trong 30 ngày gần đây có nhãn "Mới"
   // Lý do "chưa hữu ích": chọn nhanh, dễ tổng hợp khi chọn bài mới.
   const REASONS = {
     "da-biet": "Đã biết rồi",
@@ -125,6 +126,15 @@
     return BY_ID.get(ORDER[idx]);
   }
 
+  // Bài mới: có addedOn hợp lệ, trong NEW_DAYS ngày tính tới hôm nay.
+  function isNew(i) {
+    if (!DATE_RE.test(i.addedOn || "")) return false;
+    const age = dayNumber(todayKey()) - dayNumber(i.addedOn);
+    return age >= 0 && age < NEW_DAYS;
+  }
+  const newInsights = () => DATA.insights.filter(isNew);
+  const newTag = (i) => isNew(i) && h("span", { class: "new-tag" }, "Mới");
+
   const topicLabel = (id) => (DATA.topics.find((t) => t.id === id) || {}).label || id;
   const toneOf = (i) => (HEX_RE.test(i.art.tone) ? i.art.tone : BRAND);
   const focusOf = (i) => (FOCUS_RE.test(i.art.focus || "") ? i.art.focus : "50% 50%");
@@ -199,7 +209,8 @@
           back && h("a", { class: "back", href: "#/thu-vien" }, "← Thư viện"),
           h("p", { class: "hero-meta" },
             dateKey && h("span", null, formatDate(dateKey)),
-            h("span", { class: "topic" }, topicLabel(insight.topic))),
+            h("span", { class: "topic" }, topicLabel(insight.topic)),
+            newTag(insight)),
           h("h1", { class: "hero-title" }, insight.title),
           h("p", { class: "hero-why" }, a.why),
           h("p", { class: "hero-credit" },
@@ -341,7 +352,7 @@
       hero(insight, { dateKey: key }),
       h("div", { class: "wrap content" },
         storageWarning(),
-        guideBanner(),
+        guideBanner() || newBanner(),
         quoteBlock(insight.quote),
         storyBlock(insight.story),
         section("Ý chính", h("p", null, insight.explanation)),
@@ -391,15 +402,18 @@
         style: `object-position:${focusOf(i)}`,
       }),
       h("div", { class: "card-body" },
-        h("p", { class: "card-topic" }, topicLabel(i.topic)),
+        h("p", { class: "card-topic" }, topicLabel(i.topic), newTag(i)),
         h("h3", null, i.title),
         h("p", { class: "card-quote" }, inQuotes(i.quote.text))));
   }
 
   function viewLibrary() {
     setTone(BRAND, { plainTop: true });
-    const topics = [{ id: "all", label: "Tất cả" }, ...DATA.topics];
-    const list = DATA.insights.filter((i) => libraryTopic === "all" || i.topic === libraryTopic);
+    const fresh = newInsights();
+    const topics = [{ id: "all", label: "Tất cả" }, ...(fresh.length ? [{ id: "moi", label: "Mới" }] : []), ...DATA.topics];
+    if (libraryTopic === "moi" && !fresh.length) libraryTopic = "all";
+    const list = libraryTopic === "moi" ? fresh
+      : DATA.insights.filter((i) => libraryTopic === "all" || i.topic === libraryTopic);
 
     return [
       h("div", { class: "wrap-wide" },
@@ -408,7 +422,9 @@
           h("p", null, `${DATA.insights.length} bài học, mỗi bài một bức tranh khắc gỗ, một câu chuyện và một câu trích dẫn có nguồn.`)),
         h("div", { class: "chips", role: "group", "aria-label": "Lọc theo chủ đề" },
           topics.map((t) => {
-            const count = t.id === "all" ? DATA.insights.length : DATA.insights.filter((i) => i.topic === t.id).length;
+            const count = t.id === "all" ? DATA.insights.length
+              : t.id === "moi" ? fresh.length
+              : DATA.insights.filter((i) => i.topic === t.id).length;
             return h("button", {
               class: "chip",
               type: "button",
@@ -552,6 +568,27 @@
         h("button", {
           class: "btn", type: "button",
           onclick: () => { state.guideSeen = true; saveState(); box.remove(); },
+        }, "Để sau")));
+    return box;
+  }
+
+  // Báo bài mới cho người đã dùng app từ trước khi bài được thêm. "Để sau" thì ẩn tới đợt bài mới tiếp theo.
+  function newBanner() {
+    const fresh = newInsights().filter((i) => i.addedOn > state.startDate);
+    if (!fresh.length) return null;
+    const latest = fresh.map((i) => i.addedOn).sort().pop();
+    if (state.newSeen && state.newSeen >= latest) return null;
+    const topics = [...new Set(fresh.map((i) => topicLabel(i.topic)))].join(", ");
+    const box = h("aside", { class: "guide-banner new-banner" },
+      h("p", null, h("b", null, `Có ${fresh.length} bài mới. `), `Chủ đề: ${topics}.`),
+      h("div", { class: "btn-row" },
+        h("a", {
+          class: "btn primary", href: "#/thu-vien",
+          onclick: () => { libraryTopic = "moi"; state.newSeen = latest; saveState(); },
+        }, "Xem bài mới"),
+        h("button", {
+          class: "btn", type: "button",
+          onclick: () => { state.newSeen = latest; saveState(); box.remove(); },
         }, "Để sau")));
     return box;
   }

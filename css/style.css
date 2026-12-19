@@ -265,6 +265,13 @@ textarea::placeholder { color: var(--muted); opacity: 0.8; }
 }
 .btn.primary { background: var(--brand); border-color: var(--brand); color: #fff; }
 
+/* Nhãn bài mới */
+.new-tag {
+  display: inline-block; margin-left: 8px; padding: 1px 9px; border-radius: 999px; vertical-align: 1px;
+  background: var(--seal); color: #fff; font: 600 12px/1.6 var(--sans); letter-spacing: 0.02em; text-transform: none;
+}
+.hero-meta .new-tag { margin-left: 0; background: #fff; color: var(--tone); }
+
 /* Đánh giá bài và ghi chú vướng mắc */
 .rate { border-top: 1px solid var(--line); padding-top: 26px; display: grid; gap: 12px; }
 .rate .section-title { margin-bottom: 0; }

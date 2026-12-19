@@ -9,7 +9,7 @@ App web cá nhân giúp quản lý team học leadership và chiêm nghiệm h�
 
 | # | Câu hỏi | Quyết định | Lý do |
 |---|---------|------------|-------|
-| 1 | Chọn insight "Hôm nay" | Xoay vòng theo ngày, xen kẽ 6 chủ đề. Trong cùng ngày luôn là một insight | Đều đặn, không lặp chủ đề hai ngày liền |
+| 1 | Chọn insight "Hôm nay" | Xoay vòng theo ngày, xen kẽ các chủ đề. Trong cùng ngày luôn là một insight | Đều đặn, không lặp chủ đề hai ngày liền |
 | 2 | Chạy trên điện thoại | Bản thử: `scripts/serve.sh`, điện thoại cùng Wi-Fi. Sau này: GitHub Pages | Mở trực tiếp file bị chặn đọc JSON |
 | 3 | Thiếu nguồn kiểm chứng | Bỏ insight hoặc thay nguồn, không bịa | Yêu cầu gốc |
 | 4 | Nhập JSON | Gộp. Nếu trùng ngày thì hỏi ghi đè hay giữ bản hiện tại | An toàn, không mất dữ liệu |
@@ -51,7 +51,8 @@ Nguồn tin cậy ưu tiên: HBR, HBS Working Knowledge, Gallup, Google re:Work,
 
 1. **Bước 1 (xong 2026-12-19):** git + GitHub Pages (https://phamtan11.github.io/leadership-moi-ngay/); nút đánh giá bài;
    ô "Bạn đang vướng chuyện gì?". Cả hai đi vào file Xuất JSON để skill ở bước 2 đọc được.
-2. **Bước 2:** skill `/them-bai`, thêm 2–3 chủ đề mới, trường `addedOn` + nhãn "Bài mới".
+2. **Bước 2 (xong 2026-12-19, chờ duyệt PR):** skill `/them-bai`; 2 chủ đề mới (Ra quyết định, Tuyển người), 4 bài;
+   trường `addedOn` + nhãn "Mới"; hồ sơ kiểm chứng `docs/kiem-chung/`.
 3. **Bước 3 (khi có khoảng 30 bài):** lộ trình theo mục tiêu, ôn lại bài đã thử sau 2–4 tuần, tổng kết tuần.
 
 | # | Câu hỏi | Quyết định | Lý do |
@@ -60,6 +61,14 @@ Nguồn tin cậy ưu tiên: HBR, HBS Working Knowledge, Gallup, Google re:Work,
 | 15 | Lý do "chưa hữu ích" | 4 lựa chọn cố định: Đã biết rồi, Khó áp dụng, Không hợp đội tôi, Khó hiểu | Dễ bấm trên điện thoại, dễ tổng hợp hơn chữ tự do |
 | 16 | Tín hiệu đi về đâu | Chỉ trong trình duyệt và file Xuất JSON (version 2). Không gửi đi đâu | Giữ lời hứa "dữ liệu chỉ nằm trên máy bạn" |
 | 17 | Nhập file | Đánh giá mới hơn thắng; ghi chú trùng (cùng ngày, cùng chữ) bỏ qua; file version 1 vẫn nhập được | Gộp an toàn giữa điện thoại và máy tính |
+
+| # | Câu hỏi | Quyết định | Lý do |
+|---|---------|------------|-------|
+| 18 | Chọn chủ đề khi chưa có tín hiệu | Ra quyết định, Tuyển người (từ danh sách khoảng trống) | Chưa có file Xuất JSON; hai mảng quản lý nào cũng gặp |
+| 19 | Bản nháp nằm đâu | Viết thẳng vào `insights.json` trên nhánh riêng, mở pull request | Dùng git làm khâu duyệt: merge = đồng ý, `main` luôn là bản đã duyệt |
+| 20 | Hồ sơ kiểm chứng | Bắt buộc với bài có `addedOn`, validator kiểm tra | Người duyệt thấy rõ cái gì đã đối chiếu, cái gì đã bỏ |
+| 21 | Nhãn "Mới" | 30 ngày kể từ `addedOn`; thông báo ở Hôm nay chỉ cho người đã dùng app trước ngày đó | Người mới cài không cần biết bài nào "mới" |
+| 22 | Tranh bị đổi bài trong ngày? | Chấp nhận: thêm bài làm đổi vòng xoay; ngày đã ghi chép thì giữ bài cũ | Đơn giản; ảnh hưởng nhỏ |
 
 ## Cách kiểm chứng nguồn
 
