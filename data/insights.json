@@ -1,0 +1,542 @@
+{
+  "version": 2,
+  "verifiedOn": "2026-12-19",
+  "topics": [
+    { "id": "feedback", "label": "Feedback" },
+    { "id": "1-1", "label": "1-1" },
+    { "id": "giao-viec", "label": "Giao việc" },
+    { "id": "an-toan-tam-ly", "label": "An toàn tâm lý" },
+    { "id": "xung-dot", "label": "Xung đột" },
+    { "id": "dong-luc", "label": "Động lực" }
+  ],
+  "sourceTypes": {
+    "nghien-cuu": "Nghiên cứu",
+    "sach": "Sách",
+    "kinh-nghiem": "Kinh nghiệm thực tế"
+  },
+  "artCredit": {
+    "museum": "The Metropolitan Museum of Art, New York",
+    "license": "Phạm vi công cộng (CC0), chương trình Open Access của The Met"
+  },
+  "insights": [
+    {
+      "id": "feedback-sbi",
+      "topic": "feedback",
+      "title": "Nói về hành vi cụ thể, đừng nói về con người",
+      "explanation": "SBI chia một lời góp ý thành ba phần: Tình huống (khi nào, ở đâu), Hành vi (điều bạn thực sự thấy hoặc nghe) và Tác động (điều đó dẫn tới gì). Nhờ vậy, lời góp ý trở thành một quan sát mà người nghe có thể nhận ra và thay đổi, thay vì một nhãn dán lên con người họ.",
+      "action": "Chọn một việc nhỏ của một thành viên trong tuần này. Viết ra đúng ba câu S, B, I trước khi nói với họ.",
+      "question": "Gần đây tôi đã nhận xét ai bằng “tính cách” thay vì hành vi? Hành vi cụ thể đó là gì?",
+      "quote": {
+        "text": "Hãy mô tả hành vi thực tế, quan sát được. Bám vào sự việc. Đừng chen vào ý kiến hay phán xét.",
+        "original": "Describe the actual, observable behavior. Keep to the facts. Don’t insert any opinions or judgements.",
+        "by": "Center for Creative Leadership",
+        "where": "hướng dẫn dùng SBI",
+        "url": "https://www.ccl.org/blog/feedback-you-can-fathom/"
+      },
+      "story": {
+        "label": "Ví dụ",
+        "title": "Từ “bạn thật thô lỗ” đến một câu ai cũng kiểm chứng được",
+        "text": "CCL gợi ý: đừng nói “Bạn thật thô lỗ”. Hãy nói “Trong buổi họp nhóm lúc 11 giờ sáng nay, bạn đã ngắt lời tôi khi tôi đang trình bày ngân sách tháng”, rồi mô tả kết quả của hành vi đó. Họ cũng khuyên tránh những mốc mơ hồ như “tuần trước”, vì dễ gây nhầm lẫn.",
+        "source": { "name": "Center for Creative Leadership", "url": "https://www.ccl.org/blog/feedback-you-can-fathom/" }
+      },
+      "art": {
+        "file": "misaka", "w": 1280, "h": 840, "focus": "50% 50%", "tone": "#1d4744",
+        "title": "Reflection in Lake at Misaka in Kai Province (Kōshū Misaka suimen)",
+        "titleVi": "Mặt hồ Misaka ở xứ Kai",
+        "artist": "Katsushika Hokusai", "date": "khoảng 1830–32",
+        "series": "Ba mươi sáu cảnh núi Phú Sĩ",
+        "url": "https://www.metmuseum.org/art/collection/search/54868",
+        "alt": "Núi Phú Sĩ phía xa, đồi xanh và làng nhỏ bên hồ; dưới mặt nước là bóng núi phản chiếu và một con thuyền nhỏ.",
+        "why": "Mặt hồ Misaka phản chiếu núi Phú Sĩ. Một lời góp ý theo SBI cũng giống mặt hồ lặng: phản chiếu điều đã diễn ra để người kia tự nhìn thấy."
+      },
+      "source": {
+        "type": "kinh-nghiem",
+        "name": "Center for Creative Leadership (CCL): hướng dẫn dùng SBI",
+        "url": "https://www.ccl.org/blog/feedback-you-can-fathom/",
+        "note": "SBI là mô hình do CCL phát triển. Đây là hướng dẫn thực hành của một tổ chức đào tạo lãnh đạo, không phải một nghiên cứu thực nghiệm."
+      }
+    },
+    {
+      "id": "feedback-radical-candor",
+      "topic": "feedback",
+      "title": "Quan tâm cá nhân và thẳng thắn phải đi cùng nhau",
+      "explanation": "Kim Scott mô tả hai trục: quan tâm cá nhân và thách thức trực tiếp. Chỉ thẳng mà không quan tâm thì thành “hung hăng gây khó chịu”. Chỉ quan tâm mà không dám nói thẳng thì thành “thông cảm có hại”: vì nể mà không nói điều người kia cần nghe.",
+      "action": "Nhớ ra một điều bạn đang né nói với ai đó. Mở đầu bằng lý do bạn quan tâm đến họ, rồi nói thẳng điều đó trong tuần này.",
+      "question": "Điều gì tôi đang giữ lại vì ngại làm họ buồn, và việc giữ lại đó đang khiến họ mất gì?",
+      "quote": {
+        "text": "Phần lớn sai lầm trong quản lý xảy ra ở ô mà tôi gọi là “thông cảm có hại”.",
+        "original": "The vast majority of management mistakes happen in the quadrant that I call ruinous empathy.",
+        "by": "Kim Scott",
+        "where": "First Round Review",
+        "url": "https://review.firstround.com/radical-candor-the-surprising-secret-to-being-a-good-boss"
+      },
+      "story": {
+        "label": "Câu chuyện",
+        "title": "“Khi em nói ‘ừm’ sau mỗi ba từ…”",
+        "text": "Mới về Google, Kim Scott trình bày tình hình mảng AdSense trước các nhà sáng lập và CEO. Buổi họp suôn sẻ. Sau đó, sếp của bà là Sheryl Sandberg rủ đi dạo, khen nhiều điểm, rồi nói: “Nhưng em nói ‘ừm’ nhiều quá.” Scott gạt đi, kể cả khi Sandberg đề nghị công ty thuê huấn luyện viên thuyết trình. Cuối cùng Sandberg nói rõ hơn: “Khi em nói ‘ừm’ sau mỗi ba từ, nghe em thật ngớ ngẩn.” Câu đó khiến Scott chú ý. Bà tập với huấn luyện viên, bỏ được tật này, và về sau coi đó là điều tử tế nhất Sandberg có thể làm cho mình.",
+        "source": { "name": "First Round Review", "url": "https://review.firstround.com/radical-candor-the-surprising-secret-to-being-a-good-boss" }
+      },
+      "art": {
+        "file": "red-fuji", "w": 1280, "h": 882, "focus": "60% 50%", "tone": "#5a2219",
+        "title": "South Wind, Clear Sky (Gaifū kaisei), also known as Red Fuji",
+        "titleVi": "Gió nam, trời quang (Phú Sĩ đỏ)",
+        "artist": "Katsushika Hokusai", "date": "khoảng 1830–32",
+        "series": "Ba mươi sáu cảnh núi Phú Sĩ",
+        "url": "https://www.metmuseum.org/art/collection/search/36490",
+        "alt": "Núi Phú Sĩ màu đỏ cam dưới bầu trời xanh với những dải mây trắng nhỏ.",
+        "why": "Gió nam, trời quang, ngọn núi đỏ hiện rõ từng đường nét. Thẳng thắn và ấm áp có thể cùng có mặt trong một bức tranh, và trong một lời góp ý."
+      },
+      "source": {
+        "type": "sach",
+        "name": "Kim Scott, Radical Candor (bài phỏng vấn tác giả trên First Round Review)",
+        "url": "https://review.firstround.com/radical-candor-the-surprising-secret-to-being-a-good-boss",
+        "note": "Link là bài phỏng vấn tác giả về ý tưởng của cuốn sách, không phải nội dung cuốn sách."
+      }
+    },
+    {
+      "id": "1-1-gallup-regular",
+      "topic": "1-1",
+      "title": "Họp định kỳ với từng người đi cùng mức gắn kết cao hơn",
+      "explanation": "Đây là mối liên hệ thống kê từ dữ liệu khảo sát, chưa chứng minh rằng chính cuộc họp tạo ra sự gắn kết. Dù vậy, giữ nhịp 1-1 đều đặn là việc nhỏ, tốn ít chi phí, và hoàn toàn nằm trong tay người quản lý.",
+      "action": "Rà lại lịch của bạn. Ai trong nhóm chưa có cuộc 1-1 lặp lại? Đặt lịch lặp lại cho người đó ngay hôm nay.",
+      "question": "Cuộc 1-1 gần nhất của tôi là một buổi báo cáo công việc hay một cuộc trò chuyện thật sự?",
+      "quote": {
+        "text": "Gallup nhận thấy giao tiếp đều đặn, dù gặp trực tiếp, qua điện thoại hay qua kênh điện tử, gắn liền với mức gắn kết cao hơn.",
+        "original": "Gallup has found that consistent communication -- whether it occurs in person, over the phone or electronically -- is connected to higher engagement.",
+        "by": "Gallup",
+        "where": "Gallup Workplace",
+        "url": "https://www.gallup.com/workplace/236570/employees-need-regular-feedback-managers.aspx"
+      },
+      "story": {
+        "label": "Con số",
+        "stat": "gần 3×",
+        "title": "Gần gấp ba lần",
+        "text": "Theo Gallup, nhân viên có quản lý họp định kỳ với họ có khả năng gắn kết cao gần gấp ba lần so với người không được họp định kỳ. Gallup cũng ghi nhận mức gắn kết cao nhất ở những người có trao đổi với quản lý mỗi ngày.",
+        "source": { "name": "Gallup", "url": "https://www.gallup.com/workplace/236570/employees-need-regular-feedback-managers.aspx" }
+      },
+      "art": {
+        "file": "sumida-ferry", "w": 1280, "h": 872, "focus": "50% 60%", "tone": "#1b2f45",
+        "title": "Viewing the Sunset over Ryōgoku Bridge from the Onmayagashi Embankment",
+        "titleVi": "Ngắm hoàng hôn trên cầu Ryōgoku từ bến Onmayagashi",
+        "artist": "Katsushika Hokusai", "date": "khoảng 1830–32",
+        "series": "Ba mươi sáu cảnh núi Phú Sĩ",
+        "url": "https://www.metmuseum.org/art/collection/search/53845",
+        "alt": "Chiếc đò chở đầy khách trên sông lúc hoàng hôn, người lái đò chống sào; cây cầu dài bắc ngang phía xa.",
+        "why": "Chuyến đò chiều trên sông Sumida, cầu Ryōgoku phía xa. Một cuộc 1-1 đều đặn giống chuyến đò quen: người ta biết chắc sẽ có dịp sang sông, nên không phải dồn mọi chuyện vào một lần."
+      },
+      "source": {
+        "type": "nghien-cuu",
+        "name": "Gallup: giao tiếp giữa quản lý và nhân viên (khảo sát của Gallup)",
+        "url": "https://www.gallup.com/workplace/236570/employees-need-regular-feedback-managers.aspx",
+        "note": "Số liệu do Gallup tự công bố, là tương quan chứ không phải quan hệ nhân quả."
+      }
+    },
+    {
+      "id": "1-1-grove-their-meeting",
+      "topic": "1-1",
+      "title": "1-1 là cuộc họp của nhân viên, không phải của sếp",
+      "explanation": "Andy Grove coi cuộc 1-1 là buổi họp của người cấp dưới: họ quyết định chương trình, vì họ biết rõ nhất điều gì đang làm họ vướng. Việc của quản lý là lắng nghe, đặt câu hỏi và hỗ trợ.",
+      "action": "Mở đầu cuộc 1-1 tiếp theo bằng câu: “Hôm nay em muốn bàn gì trước?” và để họ dẫn.",
+      "question": "Trong cuộc 1-1 gần nhất, tôi đã nói chiếm bao nhiêu phần thời gian? Điều đó phản ánh điều gì?",
+      "quote": {
+        "text": "Chín mươi phút của bạn có thể nâng chất lượng công việc của nhân viên trong hai tuần, tức hơn tám mươi giờ làm việc.",
+        "original": "Ninety minutes of your time can enhance the quality of your subordinate's work for two weeks, or for some eighty-plus hours.",
+        "by": "Andy Grove",
+        "where": "High Output Management",
+        "url": "https://getlighthouse.com/blog/high-output-management"
+      },
+      "story": {
+        "label": "Từ cuốn sách",
+        "title": "Gặp thường xuyên đến mức nào?",
+        "text": "Grove không đặt một lịch chung cho mọi người. Ông viết rằng nên gặp 1-1 thường xuyên, chẳng hạn mỗi tuần một lần, với người còn ít kinh nghiệm trong một tình huống cụ thể, và thưa hơn, có thể vài tuần một lần, với người đã dày dạn. Thước đo là “độ trưởng thành với nhiệm vụ”: kinh nghiệm của người đó với chính việc đang làm.",
+        "source": { "name": "Lighthouse (tóm tắt High Output Management)", "url": "https://getlighthouse.com/blog/high-output-management" }
+      },
+      "art": {
+        "file": "yoshida-teahouse", "w": 1280, "h": 860, "focus": "45% 50%", "tone": "#1f3550",
+        "title": "Yoshida on the Tōkaidō (Tōkaidō Yoshida)",
+        "titleVi": "Yoshida trên đường Tōkaidō",
+        "artist": "Katsushika Hokusai", "date": "khoảng 1830–32",
+        "series": "Ba mươi sáu cảnh núi Phú Sĩ",
+        "url": "https://www.metmuseum.org/art/collection/search/55283",
+        "alt": "Bên trong một quán trà ven đường: lữ khách ngồi nghỉ, người phục vụ đứng trò chuyện; qua khung cửa lớn thấy núi Phú Sĩ phía xa.",
+        "why": "Ở quán trà ngắm núi Phú Sĩ trên đường Tōkaidō, lữ khách được mời ngồi xuống, nghỉ chân và nhìn ra khung cửa về phía ngọn núi. Cuộc 1-1 cũng nên là chỗ dừng chân dành cho người kia."
+      },
+      "source": {
+        "type": "sach",
+        "name": "Andy Grove, High Output Management (qua bài tóm tắt của Lighthouse)",
+        "url": "https://getlighthouse.com/blog/high-output-management",
+        "note": "Link là bài tóm tắt có trích lời Grove, không phải bản gốc cuốn sách. Nên đối chiếu với sách khi cần trích dẫn chính xác."
+      }
+    },
+    {
+      "id": "1-1-coaching-habit-what-else",
+      "topic": "1-1",
+      "title": "Hỏi “Còn gì nữa không?” trước khi đưa lời khuyên",
+      "explanation": "Câu trả lời đầu tiên của người đối diện hiếm khi là câu trả lời duy nhất hay tốt nhất. Hỏi thêm một lần giúp bạn chậm lại trước khi nhảy vào giải quyết, và tránh giải sai vấn đề.",
+      "action": "Trong một cuộc trò chuyện hôm nay, trước khi đưa giải pháp, hãy hỏi “Còn gì nữa không?” ít nhất một lần, rồi lắng nghe.",
+      "question": "Lần gần nhất tôi đưa lời khuyên quá sớm là khi nào? Nếu hỏi thêm, tôi có thể đã nghe được điều gì?",
+      "quote": {
+        "text": "Nói ít hơn, hỏi nhiều hơn, và thay đổi mãi mãi cách bạn dẫn dắt.",
+        "original": "Say Less, Ask More & Change the Way You Lead Forever",
+        "by": "Michael Bungay Stanier",
+        "where": "phụ đề cuốn The Coaching Habit",
+        "url": "https://www.getabstract.com/en/summary/leadership-and-management/the-coaching-habit/26647"
+      },
+      "story": {
+        "label": "Từ cuốn sách",
+        "title": "Bảy câu hỏi",
+        "text": "Cuốn sách xoay quanh bảy câu hỏi: “Bạn đang nghĩ gì?”, “Còn gì nữa không?”, “Thách thức thật sự ở đây với bạn là gì?”, “Bạn muốn gì?”, “Tôi có thể giúp gì?”, “Nếu nói có với việc này, bạn đang nói không với việc gì?” và “Điều gì hữu ích nhất với bạn?”.",
+        "source": { "name": "ASCD", "url": "https://ascd.org/el/articles/the-coaching-habit-say-less-ask-more-and-change-the-way-you-lead-forever" }
+      },
+      "art": {
+        "file": "kajikazawa", "w": 1280, "h": 849, "focus": "45% 50%", "tone": "#143456",
+        "title": "Kajikazawa in Kai Province (Kōshū Kajikazawa)",
+        "titleVi": "Kajikazawa ở xứ Kai",
+        "artist": "Katsushika Hokusai", "date": "khoảng 1830–32",
+        "series": "Ba mươi sáu cảnh núi Phú Sĩ",
+        "url": "https://www.metmuseum.org/art/collection/search/56727",
+        "alt": "Người đánh cá đứng trên mỏm đá nhô ra giữa sóng nước xanh thẫm, kéo những sợi dây câu; núi Phú Sĩ mờ phía xa.",
+        "why": "Người đánh cá đứng trên mỏm đá, thả dây xuống dòng nước xiết. Câu hỏi “Còn gì nữa không?” giống một lần thả dây sâu hơn: điều quan trọng thường nằm dưới câu trả lời đầu tiên."
+      },
+      "source": {
+        "type": "sach",
+        "name": "Michael Bungay Stanier, The Coaching Habit (bài giới thiệu trên ASCD)",
+        "url": "https://ascd.org/el/articles/the-coaching-habit-say-less-ask-more-and-change-the-way-you-lead-forever",
+        "note": "Bài ASCD liệt kê các câu hỏi trong sách. Nhận định “câu trả lời đầu tiên hiếm khi là tốt nhất” lấy từ các bài tóm tắt sách, chưa đối chiếu với bản gốc."
+      }
+    },
+    {
+      "id": "giao-viec-situational",
+      "topic": "giao-viec",
+      "title": "Giao việc theo từng người và từng việc",
+      "explanation": "Mô hình của Hersey và Blanchard mô tả bốn kiểu dẫn dắt: chỉ đạo, hướng dẫn, hỗ trợ và giao quyền. Kiểu phù hợp phụ thuộc vào mức độ sẵn sàng của người nhận với một nhiệm vụ cụ thể: cùng một người có thể rất vững việc này mà còn mới việc kia. Một số nghiên cứu không ủng hộ đầy đủ mọi khuyến nghị của mô hình, nên hãy dùng nó như một cách đặt câu hỏi, không phải công thức.",
+      "action": "Chọn một việc sắp giao. Tự hỏi: với đúng việc này, người đó cần mình chỉ dẫn nhiều, đồng hành, hay giao hẳn? Điều chỉnh cách giao cho khớp.",
+      "question": "Tôi đang giao việc theo “con người” hay theo “độ quen việc”? Ai đang được giao quá ít hoặc quá nhiều so với khả năng hiện tại?",
+      "quote": {
+        "text": "Câu trả lời nằm ở độ trưởng thành với công việc của từng người: người đó đã có bao nhiêu kinh nghiệm với chính nhiệm vụ đang làm?",
+        "original": "The answer is the job- or task-relevant maturity of each of your subordinates. In other words, how much experience does a given subordinate have with the specific task at hand?",
+        "by": "Andy Grove",
+        "where": "High Output Management",
+        "url": "https://getlighthouse.com/blog/high-output-management"
+      },
+      "story": {
+        "label": "Lịch sử",
+        "title": "Từ “vòng đời” đến “tình huống”",
+        "text": "Paul Hersey và Ken Blanchard xây dựng mô hình khi cùng viết giáo trình Management of Organizational Behavior. Năm 1969, nó ra mắt với tên “Lý thuyết vòng đời của lãnh đạo”, đến giữa thập niên 1970 mới đổi tên thành “Lãnh đạo theo tình huống”. Về sau mỗi người phát triển một phiên bản riêng: Situational Leadership của Hersey và Situational Leadership II của Blanchard.",
+        "source": { "name": "Wikipedia: Situational leadership theory", "url": "https://en.wikipedia.org/wiki/Situational_leadership_theory" }
+      },
+      "art": {
+        "file": "kanaya", "w": 1280, "h": 874, "focus": "40% 60%", "tone": "#1d4152",
+        "title": "Fuji Seen from Kanaya on the Tōkaidō (Tōkaidō Kanaya no Fuji)",
+        "titleVi": "Phú Sĩ nhìn từ Kanaya trên đường Tōkaidō",
+        "artist": "Katsushika Hokusai", "date": "khoảng 1830–32",
+        "series": "Ba mươi sáu cảnh núi Phú Sĩ",
+        "url": "https://www.metmuseum.org/art/collection/search/56365",
+        "alt": "Đoàn người khiêng kiệu và hàng hoá lội qua dòng sông nhiều sóng; bờ bên kia là cánh đồng, làng mạc và núi Phú Sĩ.",
+        "why": "Phu khuân vác lội qua sông Ōi, khiêng kiệu, khiêng hàng và đưa lữ khách vượt những con sóng. Mỗi nhóm qua sông một cách, tuỳ sức nặng của chuyến đi và tuỳ khúc sông."
+      },
+      "source": {
+        "type": "kinh-nghiem",
+        "name": "Wikipedia: Situational leadership theory",
+        "url": "https://en.wikipedia.org/wiki/Situational_leadership_theory",
+        "note": "Mô hình thực hành, bằng chứng nghiên cứu ủng hộ không đầy đủ (theo chính trang Wikipedia). Cần đọc thêm bài gốc nếu muốn đi sâu."
+      }
+    },
+    {
+      "id": "giao-viec-herzberg",
+      "topic": "giao-viec",
+      "title": "Giao trách nhiệm có ý nghĩa, không chỉ giao khối lượng",
+      "explanation": "Herzberg cho rằng lương và điều kiện làm việc chủ yếu giúp ngăn sự bất mãn, còn động lực đến từ thành tựu, sự công nhận, trách nhiệm, cơ hội thăng tiến và bản chất công việc. Vì vậy ông đề xuất làm giàu công việc: giao cho người ta phần việc có trách nhiệm thật. Lý thuyết này vẫn còn tranh cãi.",
+      "action": "Chọn một việc bạn đang giữ lại chỉ vì quen tay. Giao nó cho một người, kèm cả quyền quyết định liên quan.",
+      "question": "Việc nào tôi đang giữ chỉ vì tiện, dù nó có thể là cơ hội phát triển cho ai đó?",
+      "quote": {
+        "text": "Quên lời khen. Quên hình phạt. Quên tiền bạc. Bạn cần làm cho công việc của họ thú vị hơn.",
+        "original": "Forget praise. Forget punishment. Forget cash. You need to make their jobs more interesting.",
+        "by": "Harvard Business Review",
+        "where": "lời dẫn cho bài viết của Herzberg",
+        "url": "https://hbr.org/2003/01/one-more-time-how-do-you-motivate-employees"
+      },
+      "story": {
+        "label": "Nghiên cứu",
+        "title": "203 kỹ sư và kế toán ở Pittsburgh",
+        "text": "Lý thuyết hai yếu tố bắt nguồn từ các cuộc phỏng vấn của Herzberg với 203 kỹ sư và kế toán ở vùng Pittsburgh. Ông đề nghị họ kể lại những giai đoạn họ cực kỳ hài lòng và cực kỳ bất mãn với công việc. Về sau, sự tách bạch giữa hai nhóm yếu tố bị cho là hệ quả của chính phương pháp thu thập dữ liệu này.",
+        "source": { "name": "Wikipedia: Two-factor theory", "url": "https://en.wikipedia.org/wiki/Two-factor_theory" }
+      },
+      "art": {
+        "file": "totomi", "w": 1280, "h": 853, "focus": "50% 50%", "tone": "#4a2f2b",
+        "title": "In the Mountains of Tōtomi Province (Tōtomi sanchū)",
+        "titleVi": "Trong núi xứ Tōtomi",
+        "artist": "Katsushika Hokusai", "date": "khoảng 1830–32",
+        "series": "Ba mươi sáu cảnh núi Phú Sĩ",
+        "url": "https://www.metmuseum.org/art/collection/search/36505",
+        "alt": "Khúc gỗ lớn kê chéo trên giàn; một người đứng trên khúc gỗ, một người đứng dưới cùng kéo cưa; khói bốc lên bên phải, núi Phú Sĩ ở giữa.",
+        "why": "Trong núi Tōtomi, một người thợ đứng trên cao, một người bên dưới cùng cưa khúc gỗ khổng lồ. Herzberg cho rằng chính công việc và trách nhiệm, chứ không phải tiền thưởng, mới thắp lên động lực."
+      },
+      "source": {
+        "type": "nghien-cuu",
+        "name": "Frederick Herzberg, “One More Time: How Do You Motivate Employees?”, Harvard Business Review",
+        "url": "https://hbr.org/2003/01/one-more-time-how-do-you-motivate-employees",
+        "note": "Chỉ đọc được phần tóm tắt miễn phí trên trang HBR. Danh sách yếu tố động lực đối chiếu với Wikipedia. Lý thuyết hai yếu tố có nhiều tranh luận."
+      }
+    },
+    {
+      "id": "attl-edmondson-1999",
+      "topic": "an-toan-tam-ly",
+      "title": "Đội an toàn để nói ra thì học nhanh hơn",
+      "explanation": "Năm 1999, Amy Edmondson nghiên cứu 51 nhóm làm việc tại một công ty sản xuất và định nghĩa an toàn tâm lý của nhóm: niềm tin chung rằng nhóm là nơi an toàn để chấp nhận rủi ro trong quan hệ, như hỏi, nhận lỗi hay nêu ý kiến khác. An toàn tâm lý gắn với hành vi học hỏi của nhóm, và hành vi học hỏi gắn với hiệu quả.",
+      "action": "Cuối cuộc họp hôm nay hỏi: “Có điều gì chưa ai nói mà đáng nói không?” Rồi im lặng chờ vài giây.",
+      "question": "Ở nhóm của tôi, điều gì khiến người ta im lặng? Tôi đã làm gì khiến việc nói ra trở nên dễ hơn hay khó hơn?",
+      "quote": {
+        "text": "Bất định và phụ thuộc lẫn nhau là đặc điểm của hầu hết công việc ngày nay. Vì vậy, nếu không thể thẳng thắn, nhờ giúp đỡ hay chia sẻ sai sót, chúng ta sẽ không làm xong việc.",
+        "original": "Uncertainty and interdependence are attributes of most work today. And, therefore, without an ability to be candid, to ask for help, to share mistakes, we won’t get things done.",
+        "by": "Amy Edmondson",
+        "where": "HBS Working Knowledge",
+        "url": "https://www.library.hbs.edu/working-knowledge/four-steps-to-build-the-psychological-safety-that-high-performing-teams-need-today"
+      },
+      "story": {
+        "label": "Câu chuyện",
+        "title": "Đội giỏi hơn lại báo nhiều lỗi hơn",
+        "text": "Khi còn là nghiên cứu sinh ở Harvard Business School, Edmondson nghiên cứu mối liên hệ giữa sai sót và tinh thần đồng đội trong bệnh viện. Bà dự đoán đội giỏi sẽ mắc ít lỗi hơn. Kết quả ngược lại: những đội được đánh giá tốt hơn lại báo cáo tỷ lệ lỗi cao hơn. Bà tự hỏi: “Có lẽ đội giỏi không mắc nhiều lỗi hơn. Có lẽ họ sẵn lòng và có khả năng nói về lỗi nhiều hơn.” Bà gọi bầu không khí đó là “an toàn tâm lý”.",
+        "source": { "name": "AAMC (2019)", "url": "https://www.aamc.org/news/amy-edmondson-psychological-safety-critically-important-medicine" }
+      },
+      "art": {
+        "file": "mishima-pass", "w": 1280, "h": 848, "focus": "55% 50%", "tone": "#24452f",
+        "title": "Mishima Pass in Kai Province (Kōshū Mishima goe)",
+        "titleVi": "Đèo Mishima ở xứ Kai",
+        "artist": "Katsushika Hokusai", "date": "khoảng 1830–32",
+        "series": "Ba mươi sáu cảnh núi Phú Sĩ",
+        "url": "https://www.metmuseum.org/art/collection/search/56346",
+        "alt": "Thân cây cổ thụ khổng lồ giữa tranh, vài lữ khách dang tay vòng quanh gốc cây; phía sau là núi Phú Sĩ xanh thẫm và những đám mây trắng.",
+        "why": "Ở đèo Mishima, mấy lữ khách nối tay nhau vòng quanh thân cây cổ thụ để đo nó. Có những điều một người không ôm hết được; chỉ khi dám nối tay, cả nhóm mới đo được."
+      },
+      "source": {
+        "type": "nghien-cuu",
+        "name": "Edmondson, A. (1999). Psychological Safety and Learning Behavior in Work Teams. Administrative Science Quarterly, 44(2), 350-383",
+        "url": "https://dash.harvard.edu/entities/publication/13a7b031-0fdd-45ec-a7e0-2b80e2bc679f",
+        "note": "Bài báo khoa học đã bình duyệt (DOI 10.2307/2666999). Link là bản lưu trên kho Harvard DASH. Công cụ tự động bị máy chủ chặn khi mở, nên hãy mở bằng trình duyệt."
+      }
+    },
+    {
+      "id": "attl-project-aristotle",
+      "topic": "an-toan-tam-ly",
+      "title": "Cách đội làm việc với nhau quan trọng hơn việc ai ở trong đội",
+      "explanation": "Trong năm yếu tố Google tìm ra, an toàn tâm lý đứng đầu. Ở những đội có yếu tố này, các thành viên dám chấp nhận rủi ro dù có thể bị xem là thiếu hiểu biết, kém cỏi, tiêu cực hay gây rối. Họ tin rằng không ai làm mình bẽ mặt hay trừng phạt mình vì nhận lỗi, đặt câu hỏi hay đưa ra ý tưởng mới.",
+      "action": "Tuần này hãy để ý một hành vi của chính bạn khiến người khác dễ hoặc khó lên tiếng. Ghi lại một ví dụ cụ thể.",
+      "question": "Nếu một người trong nhóm mắc lỗi, họ sẽ báo cho tôi ngay hay giấu đến khi không giấu được nữa?",
+      "quote": {
+        "text": "Tổng thể lớn hơn tổng các phần cộng lại.",
+        "original": "The whole is greater than the sum of its parts.",
+        "by": "Aristotle",
+        "where": "câu Google chọn khi đặt tên dự án",
+        "url": "https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness"
+      },
+      "story": {
+        "label": "Nghiên cứu",
+        "title": "Không phải “ai”, mà là “như thế nào”",
+        "text": "Sau Project Oxygen về người quản lý giỏi, nhóm People Analytics của Google dùng cách làm tương tự để trả lời câu hỏi: điều gì làm nên một đội hiệu quả ở Google? Họ đặt tên dự án theo Aristotle. Kết luận: điều quan trọng không nằm nhiều ở chỗ ai ở trong đội, mà ở cách các thành viên làm việc với nhau.",
+        "source": { "name": "Google re:Work", "url": "https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness" }
+      },
+      "art": {
+        "file": "great-wave", "w": 1280, "h": 860, "focus": "35% 50%", "tone": "#11294d",
+        "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave",
+        "titleVi": "Dưới con sóng ngoài khơi Kanagawa (Sóng lừng)",
+        "artist": "Katsushika Hokusai", "date": "khoảng 1830–32",
+        "series": "Ba mươi sáu cảnh núi Phú Sĩ",
+        "url": "https://www.metmuseum.org/art/collection/search/45434",
+        "alt": "Con sóng xanh thẫm cong vút với bọt trắng như móng vuốt, phía dưới là những chiếc thuyền chở người chèo; núi Phú Sĩ nhỏ ở phía xa.",
+        "why": "Con sóng khổng lồ sắp đổ xuống những chiếc thuyền dài, người chèo cúi rạp sát mạn. Trước con sóng lớn, cách cả đội cùng chèo quan trọng hơn sức của từng người."
+      },
+      "source": {
+        "type": "nghien-cuu",
+        "name": "Google re:Work: Understand team effectiveness (Project Aristotle)",
+        "url": "https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness",
+        "note": "Báo cáo nghiên cứu nội bộ do Google công bố, không phải bài báo khoa học đã bình duyệt. Mình chủ ý không trích số lượng đội vì chưa đối chiếu được từ trang gốc."
+      }
+    },
+    {
+      "id": "attl-invite-input",
+      "topic": "an-toan-tam-ly",
+      "title": "Hỏi ý kiến trước, và nói rõ mình cũng có thể sai",
+      "explanation": "Bài tổng hợp của Harvard Business School mô tả lãnh đạo tạo được an toàn tâm lý là người dám tỏ ra mình không biết hết: họ xin ý kiến với sự khiêm tốn và cởi mở, nói những câu thành thật cho thấy họ coi trọng tiếng nói của người khác, và coi sai sót là dịp để học.",
+      "action": "Trong cuộc họp tiếp theo, hỏi ý kiến cả nhóm trước khi nêu quan điểm của bạn, và nói một câu như “Mình có thể chưa thấy hết vấn đề”.",
+      "question": "Lần gần nhất có người phản biện tôi, tôi đã phản ứng thế nào? Người đó sẽ làm lại điều đó không?",
+      "quote": {
+        "text": "Bạn không còn lựa chọn lãnh đạo bằng nỗi sợ hay quản lý bằng nỗi sợ nữa.",
+        "original": "You no longer have the option of leading through fear or managing through fear.",
+        "by": "Amy Edmondson",
+        "where": "HBS Working Knowledge",
+        "url": "https://www.library.hbs.edu/working-knowledge/four-steps-to-build-the-psychological-safety-that-high-performing-teams-need-today"
+      },
+      "story": {
+        "label": "Từ nghiên cứu",
+        "title": "Một câu hỏi tạo ra chỗ đứng",
+        "text": "Những lãnh đạo xây được an toàn tâm lý thường hỏi: “Bạn nghĩ sao?”, “Bạn có ý tưởng nào không?”. Edmondson giải thích rằng những câu hỏi như vậy trao cho người kia một chỗ đứng nhỏ nhưng vô cùng quan trọng để đáp lời, và nhờ đó việc lên tiếng tự nhiên trở nên an toàn.",
+        "source": { "name": "HBS Working Knowledge", "url": "https://www.library.hbs.edu/working-knowledge/four-steps-to-build-the-psychological-safety-that-high-performing-teams-need-today" }
+      },
+      "art": {
+        "file": "sazai-hall", "w": 1280, "h": 904, "focus": "50% 50%", "tone": "#26384a",
+        "title": "Sazai Hall at the Temple of the Five Hundred Arhats (Gohyaku Rakanji Sazaidō)",
+        "titleVi": "Điện Sazai ở chùa Ngũ Bách La Hán",
+        "artist": "Katsushika Hokusai", "date": "khoảng 1830–32",
+        "series": "Ba mươi sáu cảnh núi Phú Sĩ",
+        "url": "https://www.metmuseum.org/art/collection/search/37321",
+        "alt": "Nhiều người đứng trên ban công gỗ của một ngôi chùa nhìn ra xa, một người chỉ tay về phía núi Phú Sĩ nhỏ ở đường chân trời.",
+        "why": "Trên ban công điện Sazai, mỗi người ngắm Phú Sĩ từ một chỗ đứng, có người chỉ tay cho người bên cạnh. Một câu hỏi như “Bạn thấy gì?” mời người khác chia sẻ góc nhìn của họ."
+      },
+      "source": {
+        "type": "kinh-nghiem",
+        "name": "Harvard Business School Working Knowledge: Four Steps to Building the Psychological Safety That High-Performing Teams Need",
+        "url": "https://www.library.hbs.edu/working-knowledge/four-steps-to-build-the-psychological-safety-that-high-performing-teams-need-today",
+        "note": "Bài tổng hợp khuyến nghị thực hành dựa trên nghiên cứu, không phải bài nghiên cứu gốc."
+      }
+    },
+    {
+      "id": "xung-dot-three-conversations",
+      "topic": "xung-dot",
+      "title": "Mỗi cuộc nói chuyện khó thật ra có ba cuộc",
+      "explanation": "Stone, Patton và Heen cho rằng bên dưới mọi cuộc trò chuyện khó có ba cuộc: “Chuyện gì đã xảy ra?” (ai đúng, ai sai, ai chịu trách nhiệm), cảm xúc, và bản sắc (việc này nói gì về con người mình). Hai cuộc sau thường ngầm quyết định cuộc đầu tiên diễn ra thế nào, nên hãy đi qua cả ba trước khi gặp người kia.",
+      "action": "Chọn một cuộc nói chuyện khó đang chờ bạn. Viết ba dòng: sự việc theo cách nhìn của tôi, cảm xúc của tôi, và điều gì về bản thân tôi đang bị đe doạ.",
+      "question": "Trong cuộc nói chuyện tôi đang né, điều thật sự khiến tôi khó chịu là sự việc, cảm xúc hay hình ảnh của chính mình?",
+      "quote": {
+        "text": "Bạn không thể đưa cuộc trò chuyện theo hướng tích cực hơn cho đến khi người kia cảm thấy được lắng nghe và thấu hiểu.",
+        "original": "You can't move the conversation in a more positive direction until the other person feels heard and understood.",
+        "by": "Stone, Patton & Heen",
+        "where": "Difficult Conversations, tr. 206",
+        "url": "https://www.beyondintractability.org/bksum/stone-difficult"
+      },
+      "story": {
+        "label": "Câu chuyện",
+        "title": "“Tôi nên lấy giá bao nhiêu?”",
+        "text": "Sheila Heen, một trong ba tác giả, cho rằng các cuộc trò chuyện khó gần như không bao giờ xoay quanh câu hỏi có đáp án đúng sai. Bà lấy ví dụ câu hỏi “Tôi nên lấy giá bao nhiêu?”. Thị trường cho bạn một khoảng giá, nhưng phần khó nằm ở cuộc trò chuyện về bản sắc: mình thấy mình đáng giá bao nhiêu, và mức giá nào mình nói ra được mà không thấy mình như kẻ mạo danh hay bị lợi dụng.",
+        "source": { "name": "Entrepreneur (phỏng vấn Sheila Heen)", "url": "https://www.entrepreneur.com/article/28044" }
+      },
+      "art": {
+        "file": "mishima-mist", "w": 1280, "h": 822, "focus": "45% 55%", "tone": "#2f3a35",
+        "title": "Mishima: Morning Mist (Mishima, asagiri)",
+        "titleVi": "Mishima, sương sớm",
+        "artist": "Utagawa Hiroshige", "date": "khoảng 1833–34",
+        "series": "Năm mươi ba trạm đường Tōkaidō",
+        "url": "https://www.metmuseum.org/art/collection/search/36933",
+        "alt": "Đoàn lữ khách khiêng kiệu và một người cưỡi ngựa đi qua làng trong sương sớm; cổng đền và hàng cây phía sau chỉ còn là những bóng xám.",
+        "why": "Trong sương sớm ở Mishima, chỉ những người đi gần là rõ nét, cổng đền và hàng cây phía sau chỉ còn là bóng mờ. Trong một cuộc nói chuyện khó, cảm xúc và bản sắc cũng thường ẩn sau lớp sương “chuyện gì đã xảy ra”."
+      },
+      "source": {
+        "type": "sach",
+        "name": "Stone, Patton, Heen, Difficult Conversations (bài tóm tắt trên Beyond Intractability)",
+        "url": "https://www.beyondintractability.org/bksum/stone-difficult",
+        "note": "Link là bài tóm tắt sách, không phải bản gốc. Câu trích dẫn có số trang do bài tóm tắt ghi lại."
+      }
+    },
+    {
+      "id": "xung-dot-interests",
+      "topic": "xung-dot",
+      "title": "Hỏi vì sao họ cần điều đó, đừng cãi về điều họ đòi",
+      "explanation": "Fisher, Ury và Patton phân biệt lập trường (điều mỗi bên đòi) với lợi ích (lý do thật sự phía sau). Hai lập trường có thể mâu thuẫn trong khi lợi ích lại tương thích. Khi cùng nhìn vào lợi ích, thường xuất hiện những phương án mà cả hai bên đều chấp nhận được.",
+      "action": "Lần tới có bất đồng, hỏi: “Điều gì khiến việc này quan trọng với bạn?” Rồi nhắc lại điều bạn nghe được trước khi đáp.",
+      "question": "Trong bất đồng gần đây nhất, lợi ích thật của tôi là gì? Còn của người kia, tôi đã hỏi hay chỉ đoán?",
+      "quote": {
+        "text": "…tạo ra kết quả khôn ngoan, một cách hiệu quả và êm thấm.",
+        "original": "to produce wise outcomes efficiently and amicably",
+        "by": "Fisher, Ury & Patton",
+        "where": "mục tiêu của phương pháp đàm phán theo nguyên tắc",
+        "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/"
+      },
+      "story": {
+        "label": "Câu chuyện",
+        "title": "Cái cửa sổ ở phòng bên",
+        "text": "Fisher và Ury kể về hai người cãi nhau vì một cái cửa sổ: một người muốn mở, người kia muốn đóng. Họ giằng co giữa mở hẳn, đóng hẳn, khép hờ, hé một chút… Rồi một người thứ ba hỏi vì sao. Người thứ nhất muốn có không khí trong lành, người thứ hai muốn tránh gió lùa. Người thứ ba nghĩ một lát, rồi mở cửa sổ ở phòng bên cạnh: có không khí mà không bị gió lùa.",
+        "source": { "name": "Campolo, Middleton & McCormick (trích ví dụ trong Getting to Yes)", "url": "https://cmmllp.com/interests-vs-positions-guidelines-for-getting-to-yes-and-avoiding-negotiation-jiu-jitsu/" }
+      },
+      "art": {
+        "file": "yatsuhashi", "w": 1280, "h": 885, "focus": "50% 55%", "tone": "#1d3f4a",
+        "title": "Ancient View of Yatsuhashi in Mikawa Province (Mikawa no Yatsuhashi no kozu)",
+        "titleVi": "Cảnh xưa cầu Yatsuhashi ở xứ Mikawa",
+        "artist": "Katsushika Hokusai", "date": "khoảng 1834",
+        "series": "Những cây cầu nổi tiếng các xứ",
+        "url": "https://www.metmuseum.org/art/collection/search/45026",
+        "alt": "Cây cầu gỗ zích zắc nhiều nhịp bắc qua đầm nước, người qua lại trên cầu; một cây thông ở giữa và núi xa phía sau.",
+        "why": "Cầu Yatsuhashi gồm nhiều nhịp gỗ nối nhau theo hình chữ chi. Nó không đi thẳng, nhưng đưa được mọi người qua mặt nước. Tìm lợi ích chung cũng thường là một con đường vòng như thế."
+      },
+      "source": {
+        "type": "sach",
+        "name": "Fisher, Ury, Patton, Getting to Yes (bài giới thiệu trên Harvard Program on Negotiation)",
+        "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/",
+        "note": "Link là bài viết của Harvard Program on Negotiation giải thích phương pháp trong sách. Câu chuyện cái cửa sổ trích qua bài viết của một công ty luật, ghi rõ là ví dụ trong sách."
+      }
+    },
+    {
+      "id": "dong-luc-sdt",
+      "topic": "dong-luc",
+      "title": "Ba nhu cầu nuôi động lực từ bên trong: tự chủ, năng lực, gắn kết",
+      "explanation": "Ryan và Deci cho rằng điều kiện xã hội quyết định người ta chủ động hay thụ động. Vì vậy, thay vì hỏi “làm sao để thúc họ”, hãy hỏi “điều gì quanh họ đang nuôi hay đang cản ba nhu cầu này”.",
+      "action": "Hôm nay cho một người một lựa chọn thật sự về cách họ làm một việc, thay vì chỉ định từng bước.",
+      "question": "Ai trong nhóm đang có vẻ mất động lực? Trong ba nhu cầu, nhu cầu nào của họ đang thiếu?",
+      "quote": {
+        "text": "…ba nhu cầu tâm lý bẩm sinh, năng lực, tự chủ và gắn kết, khi được đáp ứng sẽ nâng cao động lực tự thân và sức khoẻ tinh thần; khi bị cản trở sẽ làm suy giảm động lực và sự khoẻ mạnh tinh thần.",
+        "original": "three innate psychological needs--competence, autonomy, and relatedness--which when satisfied yield enhanced self-motivation and mental health and when thwarted lead to diminished motivation and well-being.",
+        "by": "Ryan & Deci",
+        "where": "American Psychologist, 2000",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/"
+      },
+      "story": {
+        "label": "Thí nghiệm",
+        "title": "Khối Soma và những đồng tiền",
+        "text": "Năm 1969, khi làm luận án tiến sĩ, Edward Deci cho hai nhóm người tham gia giải câu đố bằng khối Soma. Ngày thứ nhất, không ai được trả tiền. Ngày thứ hai, một nhóm được trả tiền theo số câu giải được. Ngày thứ ba, Deci báo đã hết tiền. Nhóm từng được trả tiền giờ kém hứng thú hơn cả nhóm chưa bao giờ được trả, và kém hơn chính họ ở ngày đầu. Còn hứng thú của nhóm không được trả tiền lại tăng lên.",
+        "source": { "name": "University of Rochester", "url": "https://www.rochester.edu/newscenter/really-motivates-us" }
+      },
+      "art": {
+        "file": "fujimigahara", "w": 1280, "h": 880, "focus": "60% 50%", "tone": "#4a3a22",
+        "title": "Fujimigahara in Owari Province (Bishū Fujimigahara)",
+        "titleVi": "Cánh đồng Fujimigahara ở xứ Owari",
+        "artist": "Katsushika Hokusai", "date": "khoảng 1830–32",
+        "series": "Ba mươi sáu cảnh núi Phú Sĩ",
+        "url": "https://www.metmuseum.org/art/collection/search/56787",
+        "alt": "Người thợ ngồi trong lòng một chiếc thùng gỗ tròn khổng lồ đang dở dang, tay cầm dụng cụ; qua vòng thùng thấy cánh đồng và núi Phú Sĩ nhỏ xa xa.",
+        "why": "Người thợ đóng thùng say sưa với chiếc thùng gỗ khổng lồ, qua vòng thùng thấp thoáng núi Phú Sĩ. Tự chủ trong cách làm và cảm giác mình giỏi việc là nguồn động lực từ bên trong."
+      },
+      "source": {
+        "type": "nghien-cuu",
+        "name": "Ryan, R. M. & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68-78",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+        "note": "Bài báo khoa học đã bình duyệt, link là bản ghi trên PubMed. Theo Wikipedia, mức độ của hiệu ứng tiền thưởng làm giảm hứng thú thay đổi tuỳ bối cảnh."
+      }
+    },
+    {
+      "id": "dong-luc-small-wins",
+      "topic": "dong-luc",
+      "title": "Tiến bộ nhỏ mỗi ngày nuôi động lực, bế tắc bào mòn nó còn nhanh hơn",
+      "explanation": "Với người quản lý, điều này gợi ý một việc rất cụ thể: mỗi ngày, giúp ít nhất một người thấy công việc của họ tiến lên, và gỡ những vật cản khiến họ thấy mình giậm chân tại chỗ.",
+      "action": "Hôm nay hỏi một người: “Có gì đang cản việc của em không?” và gỡ ít nhất một vật cản. Ghi nhận cụ thể một bước tiến nhỏ của họ.",
+      "question": "Tuần này tôi đã giúp ai cảm thấy mình tiến bộ, và đã vô tình làm ai cảm thấy bế tắc?",
+      "quote": {
+        "text": "Chúng tôi thấy rằng, trong mọi sự kiện làm nên những ngày tốt đẹp nhất của đời sống nội tâm khi làm việc, nổi bật hơn hẳn là cảm giác đạt được tiến bộ.",
+        "original": "We found that of all the events that characterized the best inner work life days, by far the most prominent was making progress.",
+        "by": "Teresa Amabile",
+        "where": "HBS Working Knowledge",
+        "url": "https://www.library.hbs.edu/working-knowledge/how-small-wins-unleash-creativity"
+      },
+      "story": {
+        "label": "Nghiên cứu",
+        "title": "12.000 trang nhật ký",
+        "text": "Amabile và Kramer đề nghị 238 nhân viên ở bảy công ty viết nhật ký mỗi ngày trong suốt dự án, có khi kéo dài chín tháng, tổng cộng khoảng 12.000 bản. Lương thưởng hầu như không xuất hiện trong nhật ký, còn chuyện tiến bộ, hay thiếu tiến bộ, thì xuất hiện rất nhiều. Những ngày tệ nhất nổi bật ở cảm giác thụt lùi, và tác động của thụt lùi còn mạnh hơn tác động của tiến bộ.",
+        "source": { "name": "HBS Working Knowledge", "url": "https://www.library.hbs.edu/working-knowledge/how-small-wins-unleash-creativity" }
+      },
+      "art": {
+        "file": "ejiri", "w": 1280, "h": 893, "focus": "50% 55%", "tone": "#2a4433",
+        "title": "Ejiri in Suruga Province (Sunshū Ejiri)",
+        "titleVi": "Ejiri ở xứ Suruga",
+        "artist": "Katsushika Hokusai", "date": "khoảng 1830–32",
+        "series": "Ba mươi sáu cảnh núi Phú Sĩ",
+        "url": "https://www.metmuseum.org/art/collection/search/36493",
+        "alt": "Gió mạnh thổi tung giấy và một chiếc nón lên trời, lữ khách cúi người trên con đường giữa đồng; hàng cây cao nghiêng ngả, núi Phú Sĩ chỉ là nét mảnh phía xa.",
+        "why": "Một cơn gió bất chợt ở Ejiri thổi tung giấy tờ và nón của lữ khách, hàng cây oằn mình. Bế tắc nhỏ cũng giống cơn gió ấy: đủ làm chùn bước, nên người dẫn đường cần gỡ vật cản mỗi ngày."
+      },
+      "source": {
+        "type": "nghien-cuu",
+        "name": "Amabile & Kramer, The Progress Principle (bài phỏng vấn trên Harvard Business School Working Knowledge)",
+        "url": "https://www.library.hbs.edu/working-knowledge/how-small-wins-unleash-creativity",
+        "note": "Nghiên cứu nhật ký quy mô vừa, không phải thí nghiệm có đối chứng. Link là bài phỏng vấn của HBS Working Knowledge, không phải bài báo gốc."
+      }
+    }
+  ]
+}

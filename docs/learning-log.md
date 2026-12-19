@@ -1,0 +1,23 @@
+# Nhật ký học tập chi tiết
+
+Mỗi buổi ghi lại: đã thử gì, kết quả, điều rút ra.
+
+## 2026-12-18
+- Tạo repo và README đầu tiên với Claude Code.
+
+## 2026-12-19
+- Tạo cấu trúc thư mục chính: `src/`, `tests/`, `docs/`, `scripts/`, `data/`.
+- Chốt ý tưởng app "Leadership mỗi ngày", làm bản dùng thử đầu tiên.
+- Claude dùng web search để tìm nguồn, rồi tải trang về đối chiếu. Một số số liệu thấy trong kết quả tìm kiếm nhưng không có trên trang gốc nên bị bỏ. Bài học: kết quả tìm kiếm chưa phải là kiểm chứng.
+- Claude test app bằng Chrome headless: dựng trang test tạm, giả lập gõ chữ, tick, nhập file JSON.
+- Yêu cầu "fancy hơn": Claude tìm hiểu cách trình bày, chọn hướng tạp chí nghệ thuật. Mỗi bài có tranh, câu chuyện, trích dẫn.
+- Tranh lấy qua API mở của The Met (CC0), nén bằng `sips` có sẵn trên macOS, font tải về tự host.
+- Bài học về API: bản cũ có thể bị khai tử (search v1 đã ngừng, phải dùng v1.1); gọi quá nhanh bị chặn (403), phải chậm lại; có trang chặn hẳn bot.
+- Bài học về test giao diện: Chrome headless không cho cửa sổ hẹp dưới 500px nên dùng iframe 390px. Ảnh chụp đôi khi bắt hiệu ứng giữa chừng, nên chụp lại trước khi kết luận là lỗi.
+- Bộ test tự động 39 mục (lưu, tải lại, nhập JSON, lọc, mở bài, xoay vòng 14 ngày, ảnh, font): đạt hết.
+- Trao đổi chiến lược: app vẫn tĩnh, nội dung mới đi qua dây chuyền Tìm → Kiểm chứng → Viết → Duyệt → Phát hành (ghi trong `docs/ideas.md`).
+- Bước 1: thêm nút "Hữu ích / Chưa hữu ích" và ô "Bạn đang vướng chuyện gì?". Thêm 31 test mới (tổng 70), đạt hết.
+  Bài học: test tự động cũng có thể sai. Hai lỗi đầu tiên là do harness (bấm nút bằng script thì không có focus;
+  đọc nhầm thông báo cũ), không phải do app. Phải đọc kỹ trước khi sửa code.
+- Chụp màn hình phát hiện lỗi mà test không thấy: các lý do bị tràn ngang, chữ "Hướng dẫn" ở thanh tab bị xuống dòng trên màn 360px.
+- Khởi tạo git (`git init`), commit đầu tiên.

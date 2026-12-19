@@ -1,0 +1,27 @@
+# Hệ điều hành / editor
+.DS_Store
+.vscode/*
+!.vscode/settings.json
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Bí mật & cấu hình cục bộ
+.env
+.env.*
+.claude/settings.local.json
+
+# Log
+*.log
+# File sao lưu nhật ký cá nhân (không đưa lên git)
+leadership-nhat-ky-*.json
