@@ -28,7 +28,7 @@ claude
 | # | Chủ đề | Thử gì | Xong |
 |---|--------|--------|------|
 | 1 | Cơ bản | Hỏi về code, yêu cầu tạo/sửa file, chạy lệnh shell | [ ] |
-| 2 | Git | `git init`, nhờ Claude viết commit message, tạo branch | [ ] |
+| 2 | Git | `git init`, nhờ Claude viết commit message, tạo branch | [x] |
 | 3 | `CLAUDE.md` | Chạy `/init` để tạo file hướng dẫn riêng cho project | [ ] |
 | 4 | Slash command | `/help`, `/clear`, `/compact`, `/config`, `/model` | [ ] |
 | 5 | Plan mode | Nhờ Claude lập kế hoạch trước khi code (Shift+Tab) | [ ] |
@@ -38,7 +38,7 @@ claude
 | 9 | Hook | Tự động chạy formatter/test sau mỗi lần sửa file | [ ] |
 | 10 | MCP & skill | Kết nối MCP server, thử hoặc tự viết một skill | [ ] |
 | 11 | Subagent | Giao việc tìm kiếm/lập kế hoạch cho agent con | [ ] |
-| 12 | GitHub | Đẩy repo lên GitHub, tạo PR bằng `gh`, thử `/ship` | [ ] |
+| 12 | GitHub | Đẩy repo lên GitHub, tạo PR bằng `gh`, thử `/ship` | [~] đã đẩy repo, bật Pages |
 
 ## Ý tưởng project nhỏ
 
@@ -73,7 +73,8 @@ python3 scripts/validate_insights.py   # kiểm tra data/insights.json sau khi s
 
 Không mở trực tiếp `index.html` bằng cách nhấp đúp: trình duyệt sẽ chặn đọc `insights.json`.
 
-Bản online: app là trang tĩnh nên chạy được trên GitHub Pages (Settings → Pages → branch `main`, thư mục `/`).
+**Bản online:** https://phamtan11.github.io/leadership-moi-ngay/ (GitHub Pages, tự cập nhật mỗi lần đẩy lên nhánh `main`).
+Mở trên điện thoại rồi "Thêm vào màn hình chính" để dùng như app.
 File `.nojekyll` báo cho GitHub phục vụ nguyên các file, không xử lý qua Jekyll.
 
 ## Cấu trúc thư mục

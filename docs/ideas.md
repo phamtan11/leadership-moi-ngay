@@ -49,8 +49,8 @@ Nguồn tin cậy ưu tiên: HBR, HBS Working Knowledge, Gallup, Google re:Work,
 
 ### Thứ tự thực hiện
 
-1. **Bước 1 (đang làm):** git + GitHub Pages; nút đánh giá bài; ô "Bạn đang vướng chuyện gì?". Cả hai đi vào file Xuất JSON
-   để skill ở bước 2 đọc được.
+1. **Bước 1 (xong 2026-12-19):** git + GitHub Pages (https://phamtan11.github.io/leadership-moi-ngay/); nút đánh giá bài;
+   ô "Bạn đang vướng chuyện gì?". Cả hai đi vào file Xuất JSON để skill ở bước 2 đọc được.
 2. **Bước 2:** skill `/them-bai`, thêm 2–3 chủ đề mới, trường `addedOn` + nhãn "Bài mới".
 3. **Bước 3 (khi có khoảng 30 bài):** lộ trình theo mục tiêu, ôn lại bài đã thử sau 2–4 tuần, tổng kết tuần.
 

@@ -21,3 +21,5 @@ Mỗi buổi ghi lại: đã thử gì, kết quả, điều rút ra.
   đọc nhầm thông báo cũ), không phải do app. Phải đọc kỹ trước khi sửa code.
 - Chụp màn hình phát hiện lỗi mà test không thấy: các lý do bị tràn ngang, chữ "Hướng dẫn" ở thanh tab bị xuống dòng trên màn 360px.
 - Khởi tạo git (`git init`), commit đầu tiên.
+- Đẩy lên GitHub bằng `gh repo create --public --source=. --push`, bật Pages bằng `gh api .../pages`. Bản dựng đầu mất khoảng 40 giây.
+  Commit dùng email ẩn danh `…@users.noreply.github.com` để email thật không lộ trên repo công khai.
