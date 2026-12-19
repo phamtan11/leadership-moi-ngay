@@ -9,7 +9,8 @@
     { "id": "xung-dot", "label": "Xung đột" },
     { "id": "dong-luc", "label": "Động lực" },
     { "id": "quyet-dinh", "label": "Ra quyết định" },
-    { "id": "tuyen-nguoi", "label": "Tuyển người" }
+    { "id": "tuyen-nguoi", "label": "Tuyển người" },
+    { "id": "con-duong-quan-ly", "label": "Con đường quản lý" }
   ],
   "sourceTypes": {
     "nghien-cuu": "Nghiên cứu",
@@ -692,6 +693,328 @@
         "name": "Young, Klinghoffer & Liu (Microsoft). To Retain New Hires, Make Sure You Meet with Them in Their First Week (2018)",
         "url": "https://techcommunity.microsoft.com/blog/viva_insights_blog/to-retain-new-hires-make-sure-you-meet-with-them-in-their-first-week/3862418",
         "note": "Phân tích dữ liệu nội bộ của Microsoft (khảo sát và dữ liệu lịch, email đã ẩn danh), không phải bài báo khoa học có bình duyệt. Bài gốc đăng trên HBR năm 2018; link là bản Microsoft đăng lại."
+      }
+    },
+    {
+      "id": "cdql-quan-ly-moi",
+      "topic": "con-duong-quan-ly",
+      "addedOn": "2026-12-19",
+      "title": "Lên quản lý là bắt đầu lại ở vị trí người mới",
+      "explanation": "Nhiều người coi việc lên quản lý là thăng chức, tức là mình giỏi hơn về chuyên môn. Fournier dẫn lời Marc Hedlund: nghĩ như vậy là cách chắc chắn để mãi là một quản lý non tay. Tư thế tốt nhất để bắt đầu là coi quản lý là một nghề mới, và mình đang ở mức mới vào nghề. Khi đội cần một người quản lý hơn một người làm chuyên môn, phần việc chuyên môn của mình phải lùi lại.",
+      "action": "Liệt kê những việc tuần này đội cần ở bạn: tuyển người, kèm một người, gỡ vướng với nhóm khác, sửa một quy trình… Đánh dấu việc nào chỉ người quản lý làm được. Chuyển một việc chuyên môn bạn đang ôm sang người khác để có chỗ cho các việc đó.",
+      "question": "Tuần qua, lúc bận nhất, tôi đang làm người quản lý hay làm người giỏi chuyên môn nhất đội? Đội đang cần tôi ở vai nào hơn?",
+      "quote": {
+        "text": "Thật khó chấp nhận rằng “quản lý mới” là một công việc ở mức mới vào nghề, không có thâm niên ở bất kỳ mặt nào, nhưng đó là tư thế tốt nhất để bắt đầu dẫn dắt.",
+        "original": "It’s hard to accept that “new manager” is an entry-level job with no seniority on any front, but that’s the best mindset with which to start leading.",
+        "by": "Marc Hedlund",
+        "where": "The Manager’s Path, chương 4",
+        "url": "https://openlibrary.org/isbn/9781491973899"
+      },
+      "story": {
+        "label": "Từ cuốn sách",
+        "title": "Bài học khó nhất, ngắn nhất",
+        "text": "Trong sách, Cate Huston kể chị luôn giữ trong đầu một danh sách những gì đội cần. Đôi khi đội cần thêm một kỹ sư cho tháng tới, và người đó có thể là chị. Nhưng thường thì đội cần một người quản lý: để tuyển thêm người, kèm một người có tiềm năng, đi đòi thứ đội cần từ nhóm khác, sửa một quy trình chưa ổn. Chị viết: làm dở việc kỹ sư thì chị thấy tệ, còn làm dở việc quản lý là một lựa chọn chị áp lên người khác, và như thế không công bằng. Nên cuối những ngày thấy mình viết chưa đủ code, chị tự nhủ mình đã làm người quản lý tốt nhất có thể, và hôm nay như vậy là đủ.",
+        "source": {
+          "name": "The Manager’s Path, chương 6",
+          "url": "https://openlibrary.org/isbn/9781491973899"
+        }
+      },
+      "art": {
+        "file": "hakone-lake",
+        "w": 1280,
+        "h": 808,
+        "focus": "62% 60%",
+        "tone": "#1f4a5c",
+        "title": "Hakone; Kosui",
+        "titleVi": "Hồ ở Hakone",
+        "artist": "Utagawa Hiroshige",
+        "date": "khoảng 1833–34",
+        "series": "Năm mươi ba trạm đường Tōkaidō",
+        "url": "https://www.metmuseum.org/art/collection/search/36932",
+        "alt": "Một vách núi dựng đứng nhiều màu bên hồ nước xanh thẫm; một đoàn người nhỏ đội nón đang leo con đường dốc dưới chân vách, xa xa là đỉnh Phú Sĩ phủ tuyết.",
+        "why": "Đèo Hakone là đoạn dốc nhất đường Tōkaidō. Người leo đã qua nhiều trạm, nhưng tới đây vẫn phải bước chậm như người mới: một chặng mới đòi kỹ năng mới."
+      },
+      "source": {
+        "type": "sach",
+        "name": "Camille Fournier, The Manager’s Path (O’Reilly, 2017), chương 4",
+        "url": "https://openlibrary.org/isbn/9781491973899",
+        "note": "Diễn giải tiếng Việt từ sách; câu trích đã đối chiếu nguyên văn với sách. Link là bản ghi thư mục của sách trên Open Library (ISBN 978-1-491-97389-9), vì trang O’Reilly chặn truy cập tự động nên chưa kiểm được link đó."
+      }
+    },
+    {
+      "id": "cdql-giao-khong-buong",
+      "topic": "con-duong-quan-ly",
+      "addedOn": "2026-12-19",
+      "title": "Giao việc nhưng đừng buông việc",
+      "explanation": "Quản lý vi mô thường bắt đầu từ nỗi lo: một dự án quan trọng có vẻ sắp trễ, nên mình nhảy vào. Fournier chỉ ra cái giá: khi bị lấy mất quyền tự chủ, người giỏi mất động lực rất nhanh. Nhưng giao việc cũng không phải là bỏ mặc. Người giao vẫn phải có mặt ở mức cần thiết để dự án thành công: nói rõ mục tiêu và trách nhiệm, và có mặt khi được nhờ.",
+      "action": "Chọn một việc bạn đã giao mà vẫn hay nhúng tay. Hỏi người phụ trách: “Bạn đo tiến độ bằng gì? Cho mình xem chỗ đó thường xuyên nhé.” Rồi kiềm lại một hai tuần, chỉ xem chỗ họ chia sẻ. Nếu họ không có gì để cho xem, lúc đó mới đi sâu vào chi tiết.",
+      "question": "Lần gần nhất tôi nhảy vào một việc đã giao là vì dự án thật sự lệch hướng, hay vì tôi chưa tin người đó sẽ làm đúng ý mình?",
+      "quote": {
+        "text": "Mặt khác, giao việc không phải là buông bỏ trách nhiệm.",
+        "original": "On the other hand, delegation is not the same thing as abdication.",
+        "by": "Camille Fournier",
+        "where": "The Manager’s Path, chương 4",
+        "url": "https://openlibrary.org/isbn/9781491973899"
+      },
+      "story": {
+        "label": "Ví dụ trong sách",
+        "title": "Jane và Sharell",
+        "text": "Jane giao cho trưởng nhóm kỹ thuật Sanjay một dự án lớn, hạn cuối tháng. Sợ trễ, chị bắt đầu dự mọi buổi họp đứng, bình luận và chuyển cả các đầu việc, rồi báo rằng từ nay chị sẽ tự điều hành dự án hằng ngày. Dự án xong đúng hạn, nhưng Sanjay nói không muốn làm trưởng nhóm nữa, và từ đó về sớm, im lặng trong các buổi họp. Đồng nghiệp của Jane là Sharell giao cho Beth dự án lớn đầu tiên. Sharell cùng Beth chọn những buổi họp chị cần dự và những chuyện cần báo lên; cuối dự án, Beth chủ động nhờ Sharell giúp cắt bớt phạm vi để kịp hạn, và bước ra tự tin hơn.",
+        "source": {
+          "name": "The Manager’s Path, chương 4",
+          "url": "https://openlibrary.org/isbn/9781491973899"
+        }
+      },
+      "art": {
+        "file": "honjo-lumberyard",
+        "w": 1280,
+        "h": 853,
+        "focus": "30% 45%",
+        "tone": "#24405e",
+        "title": "Tatekawa in Honjō",
+        "titleVi": "Bãi gỗ ở Tatekawa, Honjō",
+        "artist": "Katsushika Hokusai",
+        "date": "khoảng 1830–32",
+        "series": "Ba mươi sáu cảnh núi Phú Sĩ",
+        "url": "https://www.metmuseum.org/art/collection/search/56386",
+        "alt": "Bãi gỗ bên kênh ở Edo: một người đứng trên chồng gỗ cao ném thanh gỗ xuống cho người bên dưới giơ tay đón; một người khác bước trên tấm ván; những bó cây dựng đứng, xa xa là núi Phú Sĩ.",
+        "why": "Người ném, người đón: việc chạy được vì mỗi người tin người kia làm phần của mình, mà vẫn dõi theo nhau."
+      },
+      "source": {
+        "type": "sach",
+        "name": "Camille Fournier, The Manager’s Path (O’Reilly, 2017), chương 4",
+        "url": "https://openlibrary.org/isbn/9781491973899",
+        "note": "Diễn giải tiếng Việt từ sách; câu trích đã đối chiếu nguyên văn với sách. Link là bản ghi thư mục của sách trên Open Library (ISBN 978-1-491-97389-9), vì trang O’Reilly chặn truy cập tự động nên chưa kiểm được link đó."
+      }
+    },
+    {
+      "id": "cdql-dung-bieu-quyet",
+      "topic": "con-duong-quan-ly",
+      "addedOn": "2026-12-19",
+      "title": "Đừng mượn biểu quyết của đội để né một tin xấu",
+      "explanation": "Khi phải nói điều khó nghe, nhiều quản lý đưa ra cho cả đội biểu quyết, vì như thế trông dân chủ. Fournier cho rằng biểu quyết chỉ công bằng khi mọi người vô tư, có lợi ích ngang nhau và hiểu bối cảnh như nhau, điều hiếm có trong một đội. Nếu biết trước kết quả sẽ bất lợi cho ai đó, hãy tự nói với họ. Theo bà, mục tiêu của người quản lý không phải là dễ chịu (nice) mà là tử tế (kind).",
+      "action": "Nghĩ tới một quyết định khó bạn đang để treo hoặc định đưa ra đội bàn. Nếu nó ảnh hưởng chủ yếu tới một người, nói riêng với người đó trước trong 1-1: điều gì thay đổi, vì sao, và bạn sẽ hỗ trợ gì. Sau đó mới nói với cả đội lý do bạn quyết định.",
+      "question": "Có quyết định nào tôi đang để cả đội “cùng chọn” chỉ vì tôi ngại là người nói ra?",
+      "quote": {
+        "text": "Đừng đẩy ai vào một cuộc biểu quyết mà bạn biết trước họ sẽ thua, thay vì nhận trách nhiệm của người quản lý là tự mình báo tin xấu đó.",
+        "original": "Don’t set people up for votes that you know will fail instead of taking the responsibility as a manager of delivering that bad news yourself.",
+        "by": "Camille Fournier",
+        "where": "The Manager’s Path, chương 5",
+        "url": "https://openlibrary.org/isbn/9781491973899"
+      },
+      "story": {
+        "label": "Ví dụ trong sách",
+        "title": "Jason và Lydia",
+        "text": "Đội của Jason đang quá tải. Ai cũng biết Charles nên làm dự án viết lại hệ thống, nhưng anh đã làm dự án riêng nhiều tháng. Jason gọi cả đội lại biểu quyết bỏ bớt dự án; đội bỏ dự án của Charles, và chỉ Charles bất ngờ, vì Jason chưa từng nói gì với anh. Lydia cũng có một “Charles” như vậy. Chị nói thẳng với anh trong 1-1 rằng ưu tiên đã đổi và đội cần anh cho dự án viết lại; Charles không vui, nhưng đội mô tả Lydia là “cứng rắn nhưng công bằng”.",
+        "source": {
+          "name": "The Manager’s Path, chương 5",
+          "url": "https://openlibrary.org/isbn/9781491973899"
+        }
+      },
+      "art": {
+        "file": "shono-shower",
+        "w": 1280,
+        "h": 821,
+        "focus": "45% 60%",
+        "tone": "#3b3f3a",
+        "title": "Sudden Shower in Shōno",
+        "titleVi": "Mưa rào ở Shōno",
+        "artist": "Utagawa Hiroshige",
+        "date": "khoảng 1833–34",
+        "series": "Năm mươi ba trạm đường Tōkaidō",
+        "url": "https://www.metmuseum.org/art/collection/search/36967",
+        "alt": "Cơn mưa rào xối xả trên sườn dốc: hai người khiêng kiệu và mấy người đội nón, khoác chiếu rơm cúi đầu chạy; một người ôm chiếc dù giấy; rặng tre ngả nghiêng trong gió.",
+        "why": "Không ai tránh được cơn mưa bằng cách chờ người khác quyết thay mình. Tin xấu cũng vậy: người quản lý phải là người bước ra nói."
+      },
+      "source": {
+        "type": "sach",
+        "name": "Camille Fournier, The Manager’s Path (O’Reilly, 2017), chương 5",
+        "url": "https://openlibrary.org/isbn/9781491973899",
+        "note": "Diễn giải tiếng Việt từ sách; câu trích đã đối chiếu nguyên văn với sách. Link là bản ghi thư mục của sách trên Open Library (ISBN 978-1-491-97389-9), vì trang O’Reilly chặn truy cập tự động nên chưa kiểm được link đó."
+      }
+    },
+    {
+      "id": "cdql-cua-mo",
+      "topic": "con-duong-quan-ly",
+      "addedOn": "2026-12-19",
+      "title": "“Cửa luôn mở” chưa đủ: hãy chủ động đi tìm vấn đề",
+      "explanation": "Nhiều quản lý nói “cửa phòng tôi luôn mở” rồi chờ đội mang vấn đề tới. Fournier viết rằng điều đó gần như không bao giờ xảy ra: cần rất can đảm mới dám đi báo vấn đề với sếp, và đôi khi chính người trong cuộc cũng chưa gọi được tên vấn đề. Có những vấn đề khiến người giỏi nghỉ việc hay dự án trễ mà không bao giờ tự tìm đến bạn. Việc của người quản lý là chủ động đi tìm: để 1-1 có chỗ cho chuyện thật ngoài danh sách việc, và nếu quản lý nhiều tầng thì gặp cả người ở cấp dưới nữa (skip-level).",
+      "action": "Trong các buổi 1-1 tuần này, thêm một câu hỏi ngoài danh sách việc, ví dụ: “Có điều gì đang làm bạn chậm lại mà mình chưa biết?” Ghi lại, và chọn một điều để xử lý ngay trong tuần.",
+      "question": "Lần gần nhất tôi bất ngờ vì một vấn đề trong đội là khi nào? Dấu hiệu của nó đã có ở đâu từ trước?",
+      "quote": {
+        "text": "Người quản lý phải nhớ rằng một phần công việc của mình là chủ động lần ra các vấn đề.",
+        "original": "One thing that managers have to keep in mind is that part of their job is to ferret out problems proactively.",
+        "by": "Camille Fournier",
+        "where": "The Manager’s Path, chương 7",
+        "url": "https://openlibrary.org/isbn/9781491973899"
+      },
+      "story": {
+        "label": "Hỏi đáp trong sách",
+        "title": "Cửa mở mà không ai vào",
+        "text": "Một người quản lý viết cho mục “Ask the CTO” trong sách: tôi đã nói với đội rằng cửa phòng tôi luôn mở, còn đặt cả giờ tiếp riêng, vậy mà chẳng ai đến, và tôi cứ phát hiện ra những vấn đề không ai báo. Fournier trả lời rằng ý nghĩ “cứ sẵn sàng là đội sẽ tự mang vấn đề tới” gần như không bao giờ thành hiện thực. Ngay cả trong một đội rất tin nhau, có những vấn đề sẽ không bao giờ được báo lên. Bạn càng ở xa đội, rủi ro càng lớn. Những vấn đề ấy càng để lâu càng tốn kém để sửa, và chúng không tự tìm đến cửa phòng bạn.",
+        "source": {
+          "name": "The Manager’s Path, chương 7",
+          "url": "https://openlibrary.org/isbn/9781491973899"
+        }
+      },
+      "art": {
+        "file": "kanbara-snow",
+        "w": 1280,
+        "h": 804,
+        "focus": "55% 60%",
+        "tone": "#2b2d33",
+        "title": "A Snowy Evening at Kanbara Station",
+        "titleVi": "Chiều tuyết ở trạm Kanbara",
+        "artist": "Utagawa Hiroshige",
+        "date": "khoảng 1833–34",
+        "series": "Năm mươi ba trạm đường Tōkaidō",
+        "url": "https://www.metmuseum.org/art/collection/search/36937",
+        "alt": "Một ngôi làng phủ tuyết dày dưới bầu trời đêm đen, tuyết vẫn rơi; vài người đội nón, khoác áo bước chậm trên con đường trắng, những ngôi nhà đóng cửa im lìm.",
+        "why": "Tuyết phủ làm cả làng trông yên ả, nhưng không ai thấy bên dưới có gì. Một đội im lặng chưa chắc là một đội không có vấn đề."
+      },
+      "source": {
+        "type": "sach",
+        "name": "Camille Fournier, The Manager’s Path (O’Reilly, 2017), chương 7",
+        "url": "https://openlibrary.org/isbn/9781491973899",
+        "note": "Diễn giải tiếng Việt từ sách; câu trích đã đối chiếu nguyên văn với sách. Link là bản ghi thư mục của sách trên Open Library (ISBN 978-1-491-97389-9), vì trang O’Reilly chặn truy cập tự động nên chưa kiểm được link đó."
+      }
+    },
+    {
+      "id": "cdql-van-hoa-so-hai",
+      "topic": "con-duong-quan-ly",
+      "addedOn": "2026-12-19",
+      "title": "Khi đội sợ mình: xin lỗi ngắn gọn, và hỏi trước khi phán",
+      "explanation": "Người quản lý có thể vô tình tạo ra văn hoá sợ hãi: nóng nảy khi có lỗi, phê bình gay gắt trước mặt người khác. Khi đó đội bớt dám thử và bắt đầu giấu lỗi. Fournier gợi ý ba cách sửa: dành thời gian cho chuyện ngoài công việc để đội thấy bạn là một con người; khi sai thì xin lỗi thật lòng và ngắn gọn; khi bất đồng thì tò mò hỏi vì sao trước khi phản bác.",
+      "action": "Lần tới khi bực vì một sai sót, hãy hỏi một câu trước khi nhận xét, ví dụ: “Chuyện gì đã dẫn tới đây?” Nếu gần đây bạn đã gắt với ai, hãy xin lỗi họ trong một câu, không kèm lời biện hộ: “Xin lỗi, hôm đó mình không nên lớn tiếng.”",
+      "question": "Lần gần nhất có người trong đội tự báo một sai sót với tôi là khi nào? Nếu đã lâu, có phải vì đội không có lỗi, hay vì họ ngại nói với tôi?",
+      "quote": {
+        "text": "Bạn đang cho đội thấy xin lỗi không làm bạn yếu đi, nó làm cả đội mạnh lên.",
+        "original": "You’re showing the team that apologizing doesn’t make you weaker — it makes the whole team stronger.",
+        "by": "Camille Fournier",
+        "where": "The Manager’s Path, chương 8",
+        "url": "https://openlibrary.org/isbn/9781491973899"
+      },
+      "story": {
+        "label": "Chuyện của tác giả",
+        "title": "Bản đánh giá đầu tiên",
+        "text": "Fournier kể chuyện của chính bà khi lần đầu làm lãnh đạo cấp cao: giỏi chuyên môn, quyết đoán, nhưng đôi khi nóng tính và tỏ ra bực bội khi việc không như ý. Bản đánh giá đầu tiên ở vai trò đó viết rằng ngay cả những người quý bà trong đội cũng thừa nhận sợ bà và sợ bị bà phê bình. Mọi người ngại thử hay mắc lỗi trước mặt bà vì sợ bị khiển trách trước đồng nghiệp, nên họ ngại hỏi bà, ngại xin góp ý. Thành ra một vòng luẩn quẩn: bà không tin họ, và họ mắc lỗi. Bà viết rằng đọc điều đó vừa sốc vừa khó chịu, nhưng rõ ràng đó là một vấn đề.",
+        "source": {
+          "name": "The Manager’s Path, chương 8",
+          "url": "https://openlibrary.org/isbn/9781491973899"
+        }
+      },
+      "art": {
+        "file": "storm-below-fuji",
+        "w": 1280,
+        "h": 851,
+        "focus": "60% 50%",
+        "tone": "#3a1d1a",
+        "title": "Storm below Mount Fuji",
+        "titleVi": "Giông dưới chân núi Phú Sĩ",
+        "artist": "Katsushika Hokusai",
+        "date": "khoảng 1830–32",
+        "series": "Ba mươi sáu cảnh núi Phú Sĩ",
+        "url": "https://www.metmuseum.org/art/collection/search/36492",
+        "alt": "Núi Phú Sĩ đỏ sẫm vươn lên bầu trời xanh có mây trắng; chân núi chìm trong bóng tối, những tia chớp đỏ loé ngang sườn.",
+        "why": "Đỉnh núi vẫn quang đãng, còn bên dưới là giông. Người đứng trên cao thường không thấy cơn bão mình gây ra ở tầng dưới."
+      },
+      "source": {
+        "type": "sach",
+        "name": "Camille Fournier, The Manager’s Path (O’Reilly, 2017), chương 8",
+        "url": "https://openlibrary.org/isbn/9781491973899",
+        "note": "Diễn giải tiếng Việt từ sách; câu trích đã đối chiếu nguyên văn với sách. Link là bản ghi thư mục của sách trên Open Library (ISBN 978-1-491-97389-9), vì trang O’Reilly chặn truy cập tự động nên chưa kiểm được link đó."
+      }
+    },
+    {
+      "id": "cdql-noi-co-va",
+      "topic": "con-duong-quan-ly",
+      "addedOn": "2026-12-19",
+      "title": "Nói “không” với sếp bằng “có, và…”",
+      "explanation": "Ở vai quản lý, nói “không” với cấp trên hiếm khi là một chữ “không” trơn. Fournier mượn kỹ thuật “yes, and” của kịch ứng tác: đồng ý với mục tiêu, và nói rõ cái giá phải trả. Cách này giữ thái độ tích cực mà vẫn vạch rõ giới hạn thực tế. Theo bà, nó thường biến một cuộc tranh cãi thành một cuộc thương lượng thực tế về thứ tự ưu tiên.",
+      "action": "Lần tới khi được giao thêm việc lúc đội đã kín lịch, thay vì “không kịp đâu”, hãy trả lời theo mẫu: “Được, và để làm việc này thì mình cần lùi việc X sang tháng sau. Anh/chị chọn giúp nhé?” Viết sẵn câu đó cho yêu cầu bạn đang nghĩ tới.",
+      "question": "Lần gần nhất tôi nói “không” với sếp, tôi đã nói về cái giá phải trả, hay chỉ nói là không làm được?",
+      "quote": {
+        "text": "Trả lời một cách tích cực mà vẫn nói rõ giới hạn của thực tế sẽ đưa bạn vào hàng lãnh đạo cấp cao.",
+        "original": "Responding with positivity while still articulating the boundaries of reality will get you into the major leagues of senior leadership.",
+        "by": "Camille Fournier",
+        "where": "The Manager’s Path, chương 6",
+        "url": "https://openlibrary.org/isbn/9781491973899"
+      },
+      "story": {
+        "label": "Từ cuốn sách",
+        "title": "Một chữ “có” chứa lời từ chối",
+        "text": "Fournier viết rằng người quản lý giỏi tạo ra môi trường để đội làm tốt nhất việc của mình, và để làm vậy, đôi khi phải nói không: với đội, với đồng cấp, và cả với sếp. Ví dụ bà đưa ra: “Vâng, chúng ta làm được dự án đó, và tất cả những gì cần làm là lùi ngày bắt đầu của một dự án khác đang có trong lộ trình.” Bà thừa nhận đây là kỹ năng khó với phần lớn kỹ sư, vốn quen chỉ ra mặt trái của mọi dự án. Bỏ được phản xạ “không, chuyện đó không thể” cần luyện tập, nhất là khi làm việc với sếp và đồng cấp.",
+        "source": {
+          "name": "The Manager’s Path, chương 6",
+          "url": "https://openlibrary.org/isbn/9781491973899"
+        }
+      },
+      "art": {
+        "file": "kintai-bridge",
+        "w": 1280,
+        "h": 860,
+        "focus": "50% 50%",
+        "tone": "#1d3d5c",
+        "title": "Kintai Bridge in Suō Province",
+        "titleVi": "Cầu Kintai ở xứ Suō",
+        "artist": "Katsushika Hokusai",
+        "date": "1827–30",
+        "series": "Những cây cầu nổi tiếng các xứ",
+        "url": "https://www.metmuseum.org/art/collection/search/36489",
+        "alt": "Cây cầu gỗ nhiều nhịp cong vồng bắc qua dòng sông xanh trên những trụ đá; người qua lại trên cầu, phía sau là ngọn núi xanh và một toà thành.",
+        "why": "Cầu Kintai không chặn dòng sông mà bắc qua nó, nhịp này nối nhịp kia. “Có, và…” cũng vậy: không chặn yêu cầu, mà nối nó với cái giá thật."
+      },
+      "source": {
+        "type": "sach",
+        "name": "Camille Fournier, The Manager’s Path (O’Reilly, 2017), chương 6",
+        "url": "https://openlibrary.org/isbn/9781491973899",
+        "note": "Diễn giải tiếng Việt từ sách; câu trích đã đối chiếu nguyên văn với sách. Link là bản ghi thư mục của sách trên Open Library (ISBN 978-1-491-97389-9), vì trang O’Reilly chặn truy cập tự động nên chưa kiểm được link đó."
+      }
+    },
+    {
+      "id": "cdql-ve-nha",
+      "topic": "con-duong-quan-ly",
+      "addedOn": "2026-12-19",
+      "title": "Về nhà đúng giờ: đội học theo giờ giấc của bạn",
+      "explanation": "Fournier phân biệt “nhanh hơn” với “làm nhiều giờ hơn”: đội làm 60 giờ một tuần để xong việc lẽ ra mất một tuần rưỡi thì không nhanh hơn, họ chỉ cho công ty thêm thời gian rảnh của mình. Khi sếp làm khuya và gửi email lúc nửa đêm, dù không đòi ai trả lời, đội vẫn hiểu rằng làm quá giờ là điều được coi trọng. Theo bà, làm quá sức như vậy khiến đội kém hiệu quả hơn, nhất là với công việc trí óc cần tỉ mỉ.",
+      "action": "Tuần này: hẹn giờ cho các email viết ngoài giờ gửi vào sáng hôm sau, và để trạng thái chat là “vắng” khi hết giờ làm. Với một việc định làm thêm tối nay, hỏi: việc này có cần làm không, và có cách nào nhanh hơn không?",
+      "question": "Đội tôi đang học được gì từ giờ giấc của tôi: rằng kết quả mới quan trọng, hay rằng ở lại muộn mới là chăm?",
+      "quote": {
+        "text": "Khi bạn làm muộn hơn mọi người, khi bạn gửi email bất kể giờ nào, dù không mong đội trả lời hay làm theo giờ đó, họ vẫn thấy bạn làm vậy và nghĩ rằng điều đó quan trọng.",
+        "original": "When you work later than everyone else, when you send those emails at all hours, even if you don’t expect your team to respond to those emails or work those hours, they see you doing it and think it’s important.",
+        "by": "Camille Fournier",
+        "where": "The Manager’s Path, chương 6",
+        "url": "https://openlibrary.org/isbn/9781491973899"
+      },
+      "story": {
+        "label": "Từ cuốn sách",
+        "title": "“Lười” và “sốt ruột” cho đúng chỗ",
+        "text": "Fournier mượn ý của Larry Wall rằng “lười, sốt ruột và ngạo mạn” là đức tính của kỹ sư, và khuyên người quản lý dùng sự lười và sốt ruột cho quy trình, không phải cho con người. Sốt ruột để tìm ra phần cốt lõi: giá trị nằm ở đâu, có cách nào gọn hơn không. Lười theo nghĩa không chấp nhận dùng thêm giờ làm thay cho suy nghĩ. Bà viết: “Về nhà đi!”, và hãy ngừng gửi email vào đêm khuya và cuối tuần. Với quản lý mới, làm thêm giờ một thời gian là chấp nhận được, miễn đừng kéo đội vào lịch đó.",
+        "source": {
+          "name": "The Manager’s Path, chương 6",
+          "url": "https://openlibrary.org/isbn/9781491973899"
+        }
+      },
+      "art": {
+        "file": "yabase-sails",
+        "w": 1280,
+        "h": 909,
+        "focus": "40% 55%",
+        "tone": "#1d4a66",
+        "title": "Returning Fishing Boats at Yabase",
+        "titleVi": "Thuyền về bến Yabase",
+        "artist": "Utagawa Hiroshige",
+        "date": "khoảng 1834–35",
+        "series": "Tám cảnh Ōmi",
+        "url": "https://www.metmuseum.org/art/collection/search/49932",
+        "alt": "Những chiếc thuyền buồm trắng và vàng căng gió trên mặt hồ xanh, đang về bến dưới bầu trời chiều ửng cam; bờ bên kia là xóm nhà dưới hàng cây và dãy núi xa.",
+        "why": "Chiều xuống, thuyền về bến. Một ngày làm việc tốt là một ngày có điểm kết thúc."
+      },
+      "source": {
+        "type": "sach",
+        "name": "Camille Fournier, The Manager’s Path (O’Reilly, 2017), chương 6",
+        "url": "https://openlibrary.org/isbn/9781491973899",
+        "note": "Diễn giải tiếng Việt từ sách; câu trích đã đối chiếu nguyên văn với sách. Link là bản ghi thư mục của sách trên Open Library (ISBN 978-1-491-97389-9), vì trang O’Reilly chặn truy cập tự động nên chưa kiểm được link đó."
       }
     }
   ]

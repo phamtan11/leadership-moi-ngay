@@ -57,7 +57,7 @@ Mỗi bài học là một trang kiểu tạp chí: một bức tranh khắc g�
 một câu chuyện có nguồn, ý chính, một hành động để thử và một câu hỏi chiêm nghiệm. Màu của trang lấy theo tông của bức tranh.
 
 - **Hôm nay**: bài của ngày, ô viết câu trả lời (tự lưu), nút "Tôi đã thử việc này" có con dấu "Đã thử"
-- **Thư viện**: 18 bài dạng thẻ tranh, lọc theo 8 chủ đề hoặc theo "Mới" (bài thêm trong 30 ngày), bấm vào để đọc cả bài
+- **Thư viện**: 25 bài dạng thẻ tranh, lọc theo 9 chủ đề hoặc theo "Mới" (bài thêm trong 30 ngày), bấm vào để đọc cả bài
 - **Nhật ký**: thống kê, bộ sưu tập tranh (sáng lên khi bạn ghi chép với bài đó), xem lại theo ngày,
   đánh dấu hành động đã thử, ô "Bạn đang vướng chuyện gì với đội?", xuất/nhập JSON để sao lưu
 - **Đánh giá bài**: cuối mỗi bài có nút "Hữu ích / Chưa hữu ích" (kèm lý do). Đánh giá và ghi chú vướng mắc
@@ -87,7 +87,7 @@ first-demo-project/
 ├── index.html         # Khung app: 4 tab Hôm nay / Thư viện / Nhật ký / Hướng dẫn
 ├── css/style.css      # Giao diện: kiểu tạp chí, chữ lớn, có chế độ tối
 ├── js/app.js          # Toàn bộ logic: xoay vòng bài, trang bài, lưu, nhật ký, xuất/nhập
-├── data/insights.json # 18 bài: insight, trích dẫn, câu chuyện, tranh, nguồn đã kiểm chứng
+├── data/insights.json # 25 bài: insight, trích dẫn, câu chuyện, tranh, nguồn đã kiểm chứng
 ├── assets/
 │   ├── art/           # 18 tranh khắc gỗ (1280px) + art/thumb/ (640px), phạm vi công cộng
 │   └── fonts/         # Be Vietnam Pro + Lora, tự host, kèm giấy phép OFL
