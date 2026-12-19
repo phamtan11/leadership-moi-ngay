@@ -7,7 +7,9 @@
     { "id": "giao-viec", "label": "Giao việc" },
     { "id": "an-toan-tam-ly", "label": "An toàn tâm lý" },
     { "id": "xung-dot", "label": "Xung đột" },
-    { "id": "dong-luc", "label": "Động lực" }
+    { "id": "dong-luc", "label": "Động lực" },
+    { "id": "quyet-dinh", "label": "Ra quyết định" },
+    { "id": "tuyen-nguoi", "label": "Tuyển người" }
   ],
   "sourceTypes": {
     "nghien-cuu": "Nghiên cứu",
@@ -536,6 +538,160 @@
         "name": "Amabile & Kramer, The Progress Principle (bài phỏng vấn trên Harvard Business School Working Knowledge)",
         "url": "https://www.library.hbs.edu/working-knowledge/how-small-wins-unleash-creativity",
         "note": "Nghiên cứu nhật ký quy mô vừa, không phải thí nghiệm có đối chứng. Link là bài phỏng vấn của HBS Working Knowledge, không phải bài báo gốc."
+      }
+    },
+    {
+      "id": "quyet-dinh-cua-hai-chieu",
+      "topic": "quyet-dinh",
+      "addedOn": "2026-12-19",
+      "title": "Phần lớn quyết định là “cửa hai chiều”: hãy quyết nhanh",
+      "explanation": "Có những quyết định khó đảo ngược, cần cân nhắc kỹ. Nhưng nhiều quyết định đổi lại được, Bezos gọi chúng là “cửa hai chiều”. Với loại này, một quy trình gọn nhẹ là đủ: hỏi “nếu sai thì cái giá là gì?”, quyết khi có khoảng 70% thông tin mong muốn, rồi giỏi nhận ra và sửa khi sai. Chờ đủ thông tin thường tốn hơn là sai rồi sửa.",
+      "action": "Chọn một quyết định đang treo trong đội. Hỏi: nếu sai thì sửa lại có khó không? Nếu là cửa hai chiều, chốt trong hôm nay và hẹn một ngày để xem lại.",
+      "question": "Tuần này đội đã phải chờ tôi ở quyết định nào mà thật ra có thể đổi lại được? Điều gì khiến tôi chần chừ?",
+      "quote": {
+        "text": "Phần lớn quyết định có lẽ nên được đưa ra khi bạn có khoảng 70% thông tin mình mong có. Nếu chờ đến 90%, thì trong đa số trường hợp, bạn đang chậm.",
+        "original": "…most decisions should probably be made with somewhere around 70% of the information you wish you had. If you wait for 90%, in most cases, you’re probably being slow.",
+        "by": "Jeff Bezos",
+        "where": "Thư gửi cổ đông Amazon năm 2016",
+        "url": "https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders"
+      },
+      "story": {
+        "label": "Chuyện thật",
+        "title": "“Tôi không đồng ý, nhưng tôi cam kết”",
+        "text": "Đội Amazon Studios muốn làm một tác phẩm gốc mà Bezos không tin: ông nghi nó không đủ hấp dẫn, khó sản xuất và điều khoản kinh doanh chưa tốt. Đội vẫn muốn làm. Thay vì bắt họ thuyết phục mình, ông trả lời rằng ông không đồng ý nhưng cam kết, và mong nó trở thành tác phẩm được xem nhiều nhất họ từng làm. Ông viết: nếu đội phải thuyết phục được ông thì vòng quyết định đã chậm hơn nhiều. Và lời khuyên “không đồng ý nhưng cam kết” áp dụng cho cả sếp.",
+        "source": { "name": "Thư gửi cổ đông Amazon năm 2016", "url": "https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders" }
+      },
+      "art": {
+        "file": "sano-boat-bridge", "w": 1280, "h": 867, "focus": "40% 60%", "tone": "#2b4d6e",
+        "title": "Old View of the Boat-bridge at Sano in Kōzuke Province (Kōzuke Sano funabashi no kozu)",
+        "titleVi": "Cầu phao xưa ở Sano, xứ Kōzuke",
+        "artist": "Katsushika Hokusai", "date": "khoảng 1830",
+        "series": "Những cây cầu nổi tiếng các xứ",
+        "url": "https://www.metmuseum.org/art/collection/search/53787",
+        "alt": "Cây cầu phao ghép từ những chiếc thuyền vắt qua dòng sông mùa đông; một người dắt ngựa thồ hàng và vài lữ khách đội nón đi trên mặt cầu phủ tuyết.",
+        "why": "Cầu phao ghép từ những chiếc thuyền: nối lại để qua sông, tháo ra khi cần. Phần lớn quyết định cũng như vậy, là cánh cửa đi được cả hai chiều."
+      },
+      "source": {
+        "type": "kinh-nghiem",
+        "name": "Jeff Bezos, Thư gửi cổ đông Amazon năm 2016 (phần “High-Velocity Decision Making”)",
+        "url": "https://www.aboutamazon.com/news/company-news/2016-letter-to-shareholders",
+        "note": "Thư của CEO kể kinh nghiệm điều hành Amazon, không phải nghiên cứu. Thư viết cho năm 2016 và công bố tháng 4/2017, nên có báo gọi là thư năm 2017."
+      }
+    },
+    {
+      "id": "quyet-dinh-pre-mortem",
+      "topic": "quyet-dinh",
+      "addedOn": "2026-12-19",
+      "title": "Tưởng tượng dự án đã thất bại, ngay trước khi bắt đầu",
+      "explanation": "Pre-mortem là buổi rút kinh nghiệm làm ngược: ngay khi lên kế hoạch, cả đội giả định dự án đã thất bại, rồi mỗi người tự viết ra lý do. Hỏi “điều gì đã làm nó hỏng?” thay vì “điều gì có thể hỏng?” cho người đang ngại một lý do chính đáng để nói ra điều họ lo. Klein dẫn một nghiên cứu năm 1989: tưởng tượng một sự việc như thể đã xảy ra giúp tăng 30% khả năng nêu đúng lý do của kết quả sau này.",
+      "action": "Ở cuộc họp khởi động tới, dành 15 phút: “Giả sử sáu tháng nữa dự án này thất bại. Mỗi người tự viết ra lý do.” Sau đó đọc lần lượt, mỗi người một lý do, đến khi hết. Người phụ trách dùng danh sách đó để sửa kế hoạch.",
+      "question": "Ở dự án hiện tại, ai trong đội có thể đang giữ một nỗi lo mà chưa nói ra? Điều gì khiến họ ngại?",
+      "quote": {
+        "text": "Khi bạn làm cho những người có ý kiến trái chiều, hiểu rõ dự án và lo về điểm yếu của nó, cảm thấy an toàn để lên tiếng, bạn tăng cơ hội thành công của dự án.",
+        "original": "By making it safe for dissenters who are knowledgeable about the undertaking and worried about its weaknesses to speak up, you can improve a project’s chances of success.",
+        "by": "Gary Klein",
+        "where": "Harvard Business Review, 9/2007",
+        "url": "https://hbr.org/2007/09/performing-a-project-premortem"
+      },
+      "story": {
+        "label": "Chuyện thật",
+        "title": "Người im lặng suốt buổi họp khởi động",
+        "text": "Trong một buổi pre-mortem cho dự án đưa các thuật toán máy tính tới tay người lập kế hoạch tác chiến không quân, một thành viên đã im lặng suốt buổi họp khởi động dài trước đó lên tiếng: một thuật toán sẽ khó chạy trên những chiếc laptop dùng ngoài hiện trường, mất hàng giờ trong khi người dùng cần kết quả nhanh. Hoá ra nhóm viết thuật toán đã có sẵn một lối tắt mà họ ngại nhắc tới. Lối tắt được đưa vào, và dự án thành công lớn.",
+        "source": { "name": "Gary Klein, Performing a Project Premortem (HBR)", "url": "https://hbr.org/2007/09/performing-a-project-premortem" }
+      },
+      "art": {
+        "file": "hida-suspension-bridge", "w": 1280, "h": 854, "focus": "60% 45%", "tone": "#3a4a24",
+        "title": "The Suspension Bridge on the Border of Hida and Etchū Provinces (Hietsu no sakai tsuribashi)",
+        "titleVi": "Cầu treo ở ranh giới xứ Hida và Etchū",
+        "artist": "Katsushika Hokusai", "date": "khoảng 1830",
+        "series": "Những cây cầu nổi tiếng các xứ",
+        "url": "https://www.metmuseum.org/art/collection/search/53192",
+        "alt": "Hai người gánh củi đi trên cây cầu treo mảnh vắt ngang vực sâu giữa hai vách núi; trời xanh, mây trắng và đàn chim bay.",
+        "why": "Trước khi bước lên cây cầu chênh vênh, ai cũng tự hỏi chỗ nào có thể đứt. Pre-mortem đặt câu hỏi đó cho cả đội, khi vẫn còn kịp gia cố."
+      },
+      "source": {
+        "type": "kinh-nghiem",
+        "name": "Gary Klein (2007). Performing a Project Premortem. Harvard Business Review, số tháng 9/2007",
+        "url": "https://hbr.org/2007/09/performing-a-project-premortem",
+        "note": "Bài ngắn mô tả phương pháp Klein dùng trong thực tế. Con số 30% là Klein dẫn lại từ nghiên cứu năm 1989 của Mitchell, Russo và Pennington. Trang HBR có tường phí: đọc tự do được tóm tắt và đoạn mở đầu."
+      }
+    },
+    {
+      "id": "tuyen-nguoi-phong-van-cau-truc",
+      "topic": "tuyen-nguoi",
+      "addedOn": "2026-12-19",
+      "title": "Hỏi mọi ứng viên cùng câu hỏi, chấm cùng một thang",
+      "explanation": "Phỏng vấn có cấu trúc là dùng cùng một cách đánh giá cho mọi ứng viên của cùng vị trí: cùng bộ câu hỏi, cùng thang chấm đã thống nhất từ trước. Theo re:Work của Google, nghiên cứu học thuật nhiều năm cho thấy cách này dự đoán hiệu quả công việc tốt hơn phỏng vấn tự do, và giảm chênh lệch giữa các nhóm ứng viên. Có hai loại câu hỏi: hành vi (“Hãy kể về một lần…”) để xem họ đã làm gì, và giả định (“Bạn sẽ làm gì nếu…”) để xem họ sẽ làm gì.",
+      "action": "Trước buổi phỏng vấn tới, viết 3 câu hỏi hành vi gắn với điều quan trọng nhất của vị trí. Với mỗi câu, ghi sẵn thế nào là câu trả lời tốt, tạm được và yếu. Dùng đúng bộ này cho mọi ứng viên.",
+      "question": "Lần tuyển gần nhất, tôi chọn người vì tiêu chí rõ ràng hay vì cảm giác “hợp”? Nếu là tiêu chí, đó là những gì?",
+      "quote": {
+        "text": "Phỏng vấn có cấu trúc là một trong những công cụ tốt nhất chúng tôi có để nhận ra những ứng viên mạnh nhất.",
+        "original": "Structured interviews are one of the best tools we have to identify the strongest job candidates.",
+        "by": "Melissa Harrell",
+        "where": "Google re:Work",
+        "url": "https://rework.withgoogle.com/intl/en/guides/a-guide-to-structured-interviewing-for-better-hiring-practices"
+      },
+      "story": {
+        "label": "Kết quả tại Google",
+        "stat": "35%",
+        "title": "Bị từ chối mà vẫn hài lòng hơn",
+        "text": "re:Work kể lại điều Google thấy khi dùng phỏng vấn có cấu trúc. Có sẵn câu hỏi, hướng dẫn và thang chấm tốt giúp tiết kiệm trung bình 40 phút mỗi buổi phỏng vấn. Người phỏng vấn thấy mình chuẩn bị tốt hơn. Và ngay cả những ứng viên bị từ chối cũng hài lòng hơn 35% so với người không được phỏng vấn có cấu trúc. Trang cũng chỉ ra một rào cản: người phỏng vấn thường nghĩ mình đã phỏng vấn giỏi, nên không thấy cần thay đổi.",
+        "source": { "name": "Google re:Work: A guide to structured interviewing", "url": "https://rework.withgoogle.com/intl/en/guides/a-guide-to-structured-interviewing-for-better-hiring-practices" }
+      },
+      "art": {
+        "file": "hodogaya", "w": 1280, "h": 855, "focus": "50% 55%", "tone": "#7a3522",
+        "title": "Hodogaya on the Tōkaidō (Tōkaidō Hodogaya)",
+        "titleVi": "Hodogaya trên đường Tōkaidō",
+        "artist": "Katsushika Hokusai", "date": "khoảng 1830–32",
+        "series": "Ba mươi sáu cảnh núi Phú Sĩ",
+        "url": "https://www.metmuseum.org/art/collection/search/55369",
+        "alt": "Một hàng thông cao dọc đường Tōkaidō, phía xa là núi Phú Sĩ; dưới hàng cây, người khiêng kiệu, người cưỡi ngựa và lữ khách đi bộ đang đi qua.",
+        "why": "Người khiêng kiệu, người cưỡi ngựa, người đi bộ: ai cũng đi qua cùng một hàng thông, trên cùng một con đường. Phỏng vấn có cấu trúc cũng cho mọi ứng viên một lối đi như nhau."
+      },
+      "source": {
+        "type": "kinh-nghiem",
+        "name": "Google re:Work: A guide to structured interviewing for better hiring practices",
+        "url": "https://rework.withgoogle.com/intl/en/guides/a-guide-to-structured-interviewing-for-better-hiring-practices",
+        "note": "Hướng dẫn thực hành của Google (cập nhật 3/2026). Trang nói có nghiên cứu học thuật ủng hộ nhưng không nêu tên nghiên cứu hay con số. Các con số 40 phút và 35% là số liệu nội bộ của Google do trang đưa ra."
+      }
+    },
+    {
+      "id": "tuyen-nguoi-tuan-dau",
+      "topic": "tuyen-nguoi",
+      "addedOn": "2026-12-19",
+      "title": "Gặp riêng người mới ngay trong tuần đầu",
+      "explanation": "Microsoft theo dõi khoảng 3.000 nhân viên mới bằng khảo sát sau tuần đầu và sau 90 ngày, ghép với dữ liệu lịch và email đã ẩn danh. Kết luận của họ: buổi 1-1 với quản lý ngay trong tuần đầu rất quan trọng. Sau 90 ngày, người mới có buổi 1-1 đó thường có mạng lưới nội bộ lớn hơn 12% và dành gần gấp ba thời gian cộng tác với đội so với người không có.",
+      "action": "Nếu đội sắp có người mới: đặt lịch 1-1 ngay trong tuần đầu, và nhờ một người cùng đội làm “bạn đồng hành”, gặp người mới đều đặn trong 90 ngày. Nếu chưa có ai mới, hỏi người vào gần nhất: “Tuần đầu của bạn đã thiếu điều gì?”",
+      "question": "Tuần đầu của người vào đội gần nhất diễn ra thế nào? Tôi đã gặp riêng họ khi nào, và ai đã chỉ cho họ “luật ngầm” của đội?",
+      "quote": {
+        "text": "Người đồng hành có thể cho người mới loại bối cảnh mà bạn sẽ không tìm thấy trong sổ tay nhân viên.",
+        "original": "Onboarding buddies can give the type of context you won’t find in the employee handbook.",
+        "by": "Candice Young, Dave Haspas và Dawn Klinghoffer",
+        "where": "Microsoft, “Every new employee needs an onboarding buddy”",
+        "url": "https://techcommunity.microsoft.com/blog/viva_insights_blog/every-new-employee-needs-an-onboarding-buddy/3862435"
+      },
+      "story": {
+        "label": "Thử nghiệm ở Microsoft",
+        "stat": "97%",
+        "title": "Gặp bạn đồng hành càng nhiều, càng nhanh vào việc",
+        "text": "Microsoft thử chương trình “bạn đồng hành” với 600 nhân viên. Trong 90 ngày đầu, 56% người mới gặp bạn đồng hành ít nhất một lần nói rằng người đó giúp họ nhanh chóng làm được việc. Tỉ lệ này là 73% với người gặp 2–3 lần, 86% với 4–8 lần và 97% với hơn 8 lần. Đây là tự đánh giá của người mới. Microsoft cũng thấy bạn đồng hành có cùng quản lý với người mới được đánh giá cao hơn.",
+        "source": { "name": "Microsoft: Every new employee needs an onboarding buddy (2019)", "url": "https://techcommunity.microsoft.com/blog/viva_insights_blog/every-new-employee-needs-an-onboarding-buddy/3862435" }
+      },
+      "art": {
+        "file": "nihonbashi-morning", "w": 1280, "h": 860, "focus": "50% 55%", "tone": "#5b3a26",
+        "title": "Stations One: Morning View of Nihonbashi",
+        "titleVi": "Buổi sáng ở Nihonbashi",
+        "artist": "Utagawa Hiroshige", "date": "khoảng 1833–34",
+        "series": "Năm mươi ba trạm đường Tōkaidō",
+        "url": "https://www.metmuseum.org/art/collection/search/36922",
+        "alt": "Bình minh trên cầu Nihonbashi ở Edo: một đoàn người khiêng hòm đỏ, cầm cờ lông bước qua cầu; phía trước, những người gánh giỏ cá đứng bên cổng gỗ.",
+        "why": "Nihonbashi là trạm đầu tiên của đường Tōkaidō, nơi hành trình bắt đầu lúc trời vừa sáng. Tuần đầu của người mới cũng là buổi sáng như thế: khởi đầu tốt thì cả chặng đường dễ hơn."
+      },
+      "source": {
+        "type": "nghien-cuu",
+        "name": "Young, Klinghoffer & Liu (Microsoft). To Retain New Hires, Make Sure You Meet with Them in Their First Week (2018)",
+        "url": "https://techcommunity.microsoft.com/blog/viva_insights_blog/to-retain-new-hires-make-sure-you-meet-with-them-in-their-first-week/3862418",
+        "note": "Phân tích dữ liệu nội bộ của Microsoft (khảo sát và dữ liệu lịch, email đã ẩn danh), không phải bài báo khoa học có bình duyệt. Bài gốc đăng trên HBR năm 2018; link là bản Microsoft đăng lại."
       }
     }
   ]

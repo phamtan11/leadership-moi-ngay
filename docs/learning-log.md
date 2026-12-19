@@ -23,3 +23,9 @@ Mỗi buổi ghi lại: đã thử gì, kết quả, điều rút ra.
 - Khởi tạo git (`git init`), commit đầu tiên.
 - Đẩy lên GitHub bằng `gh repo create --public --source=. --push`, bật Pages bằng `gh api .../pages`. Bản dựng đầu mất khoảng 40 giây.
   Commit dùng email ẩn danh `…@users.noreply.github.com` để email thật không lộ trên repo công khai.
+- Bước 2: viết skill `.claude/skills/them-bai/SKILL.md`. Skill là file hướng dẫn: gõ `/them-bai` thì Claude làm theo đúng quy trình đó.
+- Chạy thử quy trình cho 4 bài. Bài HBR có tường phí: đối chiếu qua một bản PDF có đoạn mở đầu khớp từng chữ với HBR,
+  ghi rõ trong hồ sơ kiểm chứng. Những gì chỉ thấy trong kết quả tìm kiếm thì bỏ.
+- Bài học về test: trình duyệt cache cả file test lẫn file dữ liệu, nên chạy lại test bằng profile mới hoặc tắt cache.
+  Ảnh nhỏ 640px ở khung 390px là đúng (srcset), test sai khi đòi ảnh 1280px.
+- Tổng 86 test (39 + 31 + 16), đạt hết.
